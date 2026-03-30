@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="navbar-inner">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">KAM</div>
+          <div class="brand-text">
+            <div class="brand-name">Kimani Andrew Munn</div>
+            <div class="brand-title">
+              Cloud Engineer | Cybersecurity Analyst
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#cloud">Cloud</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div
+          class="welcome-pop"
+          id="welcome-pop"
+          role="status"
+          aria-live="polite"
+        >
+          Welcome To My Portfolio
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Cloud Engineer | Cybersecurity Analyst</h1>
+
+        <p></p>
+        <p></p>
+        <p></p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">View Work</a>
+          <div
+            class="resume-preview-trigger"
+            data-resume-preview="MyResume.pdf#page=1"
+          >
+            <a
+              href="MyResume.pdf"
+              download="Kimani-Munn-Resume.pdf"
+              class="btn outline"
+            >
+              View Resume
+            </a>
+            <div class="resume-preview">
+              <iframe title="Resume preview" loading="lazy"></iframe>
+            </div>
+          </div>
+          <div
+            class="github-preview-trigger"
+            data-github-preview="https://github.com/kimani-19"
+          >
+            <a
+              href="https://github.com/kimani-19"
+              target="_blank"
+              rel="noreferrer noopener"
+              class="btn outline"
+            >
+              View GitHub
+            </a>
+            <div class="github-preview" aria-live="polite">
+              <div class="github-preview-inner">
+                <div class="github-preview-title">GitHub preview</div>
+                <div class="github-preview-body">Hover to load…</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <img src="Profile-image.jpeg" alt="Kimani Munn" loading="lazy" />
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section fade-in">
+      <h2>About</h2>
+      <p>
+        I’m a Master’s graduate in Computer Science with a focus on Cloud
+        Engineering and Cybersecurity. I have experience in deploying
+        applications, configuring cloud infrastructure, and implementing
+        security measures to protect systems. I am passionate about building
+        reliable and secure cloud solutions that solve real-world problems. I am
+        a proud graduate of Florida Atlantic University, where I honed my skills
+        in programming, cloud technologies, and cybersecurity practices. I am
+        eager to apply my knowledge and experience to contribute to innovative
+        projects and grow as a cloud engineer.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section fade-in">
+      <h2>Core Skills</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Programming</h3>
+          <p>JavaScript, Python, HTML, CSS</p>
+        </div>
+
+        <div class="card">
+          <h3>Cloud</h3>
+          <p>AWS, GCP, VM Deployment, Load Balancers, Networking</p>
+        </div>
+
+        <div class="card">
+          <h3>Security</h3>
+          <p>Firewalls, Access Control, Network Security</p>
+        </div>
+
+        <div class="card">
+          <h3>Tools</h3>
+          <p>Linux, GitHub, VS Code</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOUD SECTION -->
+    <section id="cloud" class="section fade-in">
+      <h2>Cloud &amp; Security Experience</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Infrastructure Deployment</h3>
+          <p>
+            Deployed applications using virtual machines and configured
+            networking rules, including firewall and access permissions.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Load Balancing</h3>
+          <p>
+            Configured load balancer to distribute traffic and improve system
+            availability.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>System Security</h3>
+          <p>
+            Implemented security practices including port control, secure
+            access, and monitoring.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section fade-in">
+      <h2>Projects</h2>
+
+      <div class="grid">
+        <div class="card project">
+          <h3>Cloud Web Deployment Demo</h3>
+          <p>
+            Designed and deployed a full-stack web application on cloud
+            infrastructure For ASP Global Technologies.
+          </p>
+          <ul>
+            <li>Configured VM instance &amp; networking</li>
+            <li>Implemented firewall rules (HTTP/HTTPS)</li>
+            <li>Optimized performance &amp; uptime</li>
+          </ul>
+          <span>Tech: Google Cloud, HTML, CSS, JavaScript</span>
+        </div>
+
+        <div class="card project">
+          <h3>Collaborative Application (CookGenie)</h3>
+          <p>
+            Built a team-based application with backend logic and user
+            interaction.
+          </p>
+          <ul>
+            <li>Developed backend functionality</li>
+            <li>Collaborated using Git workflows</li>
+            <li>Debugged and tested features</li>
+          </ul>
+          <span>Tech: Python, JavaScript</span>
+        </div>
+
+        <div class="card project">
+          <h3>UI Optimization Project</h3>
+          <p>Enhanced application performance and user experience.</p>
+          <ul>
+            <li>Improved UI responsiveness</li>
+            <li>Reduced load times</li>
+            <li>Fixed bugs and usability issues</li>
+          </ul>
+          <span>Tech: HTML, CSS, JavaScript</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section fade-in">
+      <h2>Contact</h2>
+      <p>
+        Email: <a href="mailto:Munnandrew@gmail.com">Munnandrew@gmail.com</a>
+      </p>
+      <p>
+        GitHub:
+        <a
+          href="https://github.com/kimani-19"
+          target="_blank"
+          rel="noreferrer noopener"
+          >github.com/kimani-19</a
+        >
+      </p>
+      <p>
+        LinkedIn:
+        <a
+          href="https://www.linkedin.com/in/kimani-munn/"
+          target="_blank"
+          rel="noreferrer noopener"
+          >linkedin.com/in/kimani-munn/</a
+        >
+      </p>
+    </section>
+
+    <footer>
+      <p>© 2026 Kimani Munn</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
