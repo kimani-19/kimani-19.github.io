@@ -13,6 +13,7 @@
       <link rel="stylesheet" href="css/hero.css" />
       <link rel="stylesheet" href="css/about.css" />
       <link rel="stylesheet" href="css/projects.css" />
+      <link rel="stylesheet" href="css/domino.css" />
   </head>
   <body>
     <header class="navbar">
@@ -567,65 +568,283 @@
 
 </section>
 
+<!-- ========================================
+     INTERACTIVE ENGINEERING PROCESS
+     ======================================== -->
 
-    <!-- SKILLS -->
-    <section id="skills" class="section fade-in">
-      <h2>Core Skills</h2>
+<section
+  id="engineering-process"
+  class="section engineering-section fade-in"
+>
 
-      <div class="grid">
-        <div class="card">
-          <h3>Programming</h3>
-          <p>JavaScript, Python, HTML, CSS</p>
-        </div>
+  <div class="section-heading">
 
-        <div class="card">
-          <h3>Cloud</h3>
-          <p>AWS, GCP, VM Deployment, Load Balancers, Networking</p>
-        </div>
+    <span class="section-eyebrow">
+      HOW I ENGINEER SOLUTIONS
+    </span>
 
-        <div class="card">
-          <h3>Security</h3>
-          <p>Firewalls, Access Control, Network Security</p>
-        </div>
+    <h2>Every Solution Starts With a Problem.</h2>
 
-        <div class="card">
-          <h3>Tools</h3>
-          <p>Linux, GitHub, VS Code</p>
-        </div>
+    <p>
+      My approach to software engineering and systems
+      analysis connects business requirements,
+      technical decisions, and practical outcomes.
+    </p>
+
+  </div>
+
+  <div class="domino-panel" id="engineering-domino">
+
+    <div class="domino-header">
+
+      <span class="domino-indicator"></span>
+
+      SOFTWARE ENGINEERING LIFECYCLE
+
+    </div>
+
+    <div class="domino-track" id="domino-track">
+
+      <!-- STAGE 01 -->
+
+      <button
+        type="button"
+        class="domino-step active"
+        style="--step: 0"
+        aria-pressed="true"
+        data-stage="01"
+        data-title="Problem Identification"
+        data-description="Understand the business challenge, identify operational inefficiencies, and establish what the proposed technology solution needs to accomplish."
+        data-tools="Business Requirements · Problem-Solving · Stakeholder Needs"
+        disabled
+      >
+
+        <span class="domino-stage">
+
+          <span class="domino-tile">
+            <span class="domino-symbol">?</span>
+            <span class="domino-number">01</span>
+          </span>
+
+        </span>
+
+        <span class="domino-label">
+          Problem Identification
+        </span>
+
+      </button>
+
+      <!-- STAGE 02 -->
+
+      <button
+        type="button"
+        class="domino-step"
+        style="--step: 1"
+        aria-pressed="false"
+        data-stage="02"
+        data-title="Systems Analysis"
+        data-description="Analyze business requirements, existing workflows, enterprise applications, database structures, and opportunities for system integration and operational improvement."
+        data-tools="Sage 300 · SQL · Power BI · Process Analysis"
+        disabled
+      >
+
+        <span class="domino-stage">
+
+          <span class="domino-tile">
+            <span class="domino-symbol">&#8981;</span>
+            <span class="domino-number">02</span>
+          </span>
+
+        </span>
+
+        <span class="domino-label">
+          Systems Analysis
+        </span>
+
+      </button>
+
+      <!-- STAGE 03 -->
+
+      <button
+        type="button"
+        class="domino-step"
+        style="--step: 2"
+        aria-pressed="false"
+        data-stage="03"
+        data-title="Architecture &amp; Design"
+        data-description="Design the application architecture, database relationships, API integrations, security controls, and communication between frontend and backend systems."
+        data-tools="System Design · PostgreSQL · REST APIs · Modular Architecture"
+        disabled
+      >
+
+        <span class="domino-stage">
+
+          <span class="domino-tile">
+            <span class="domino-symbol">&#9671;</span>
+            <span class="domino-number">03</span>
+          </span>
+
+        </span>
+
+        <span class="domino-label">
+          Architecture &amp; Design
+        </span>
+
+      </button>
+
+      <!-- STAGE 04 -->
+
+      <button
+        type="button"
+        class="domino-step"
+        style="--step: 3"
+        aria-pressed="false"
+        data-stage="04"
+        data-title="Software Development"
+        data-description="Develop responsive interfaces, backend services, database-driven applications, and reusable software components using appropriate programming languages and frameworks."
+        data-tools="TypeScript · JavaScript · React · Next.js · Node.js · Python"
+        disabled
+      >
+
+        <span class="domino-stage">
+
+          <span class="domino-tile">
+            <span class="domino-symbol">&lt;/&gt;</span>
+            <span class="domino-number">04</span>
+          </span>
+
+        </span>
+
+        <span class="domino-label">
+          Software Development
+        </span>
+
+      </button>
+
+      <!-- STAGE 05 -->
+
+      <button
+        type="button"
+        class="domino-step"
+        style="--step: 4"
+        aria-pressed="false"
+        data-stage="05"
+        data-title="Testing &amp; Deployment"
+        data-description="Validate application functionality, troubleshoot defects, test API endpoints and security controls, and deploy applications through controlled development workflows."
+        data-tools="Git · GitHub · Postman · cURL · Vercel · GCP"
+        disabled
+      >
+
+        <span class="domino-stage">
+
+          <span class="domino-tile">
+            <span class="domino-symbol">&#10003;</span>
+            <span class="domino-number">05</span>
+          </span>
+
+        </span>
+
+        <span class="domino-label">
+          Testing &amp; Deployment
+        </span>
+
+      </button>
+
+      <!-- STAGE 06 -->
+
+      <button
+        type="button"
+        class="domino-step"
+        style="--step: 5"
+        aria-pressed="false"
+        data-stage="06"
+        data-title="Business Impact"
+        data-description="Evaluate application outcomes, collect feedback, identify opportunities for improvement, and continuously refine technology solutions based on changing business requirements."
+        data-tools="Business Intelligence · Analytics · Continuous Improvement"
+        disabled
+      >
+
+        <span class="domino-stage">
+
+          <span class="domino-tile">
+            <span class="domino-symbol">&#8599;</span>
+            <span class="domino-number">06</span>
+          </span>
+
+        </span>
+
+        <span class="domino-label">
+          Business Impact
+        </span>
+
+      </button>
+
+    </div>
+
+    <!-- INTERACTIVE STAGE INFORMATION -->
+
+    <div
+      class="domino-details"
+      aria-live="polite"
+      aria-atomic="true"
+    >
+
+      <span
+        class="domino-step-indicator"
+        id="domino-stage-number"
+      >
+        STAGE 01 / 06
+      </span>
+
+      <h3 id="domino-stage-title">
+        Problem Identification
+      </h3>
+
+      <p id="domino-stage-description">
+        Understand the business challenge, identify
+        operational inefficiencies, and establish
+        what the proposed technology solution
+        needs to accomplish.
+      </p>
+
+      <div class="domino-tools">
+
+        <span>TECHNOLOGIES &amp; METHODS</span>
+
+        <p id="domino-stage-tools">
+          Business Requirements · Problem-Solving ·
+          Stakeholder Needs
+        </p>
+
       </div>
-    </section>
 
-    <!-- CLOUD SECTION -->
-    <section id="cloud" class="section fade-in">
-      <h2>Cloud &amp; Security Experience</h2>
+    </div>
 
-      <div class="grid">
-        <div class="card">
-          <h3>Infrastructure Deployment</h3>
-          <p>
-            Deployed applications using virtual machines and configured
-            networking rules, including firewall and access permissions.
-          </p>
-        </div>
+    <!-- ANIMATION CONTROLS -->
 
-        <div class="card">
-          <h3>Load Balancing</h3>
-          <p>
-            Configured load balancer to distribute traffic and improve system
-            availability.
-          </p>
-        </div>
+    <div class="domino-actions">
 
-        <div class="card">
-          <h3>System Security</h3>
-          <p>
-            Implemented security practices including port control, secure
-            access, and monitoring.
-          </p>
-        </div>
-      </div>
-    </section>
+      <button
+        type="button"
+        class="domino-replay"
+        id="domino-replay"
+        hidden
+      >
+        <span aria-hidden="true">&#8635;</span>
 
+        Trigger Domino Effect
+
+      </button>
+
+    </div>
+
+    <p class="domino-footer">
+      ANALYZE · DESIGN · DEVELOP · DEPLOY · DELIVER
+    </p>
+
+  </div>
+
+</section>
 
 <!-- ========================================
      FEATURED ENGINEERING PROJECTS
@@ -1499,5 +1718,6 @@
 <script type="module" src="js/counters.js"></script>
 <script type="module" src="js/reveal.js"></script>
 <script type="module" src="js/projects.js"></script>
+<script type="module" src="js/domino.js"></script>
   </body>
 </html>
