@@ -1,0 +1,552 @@
+
+/* ========================================
+   INTERACTIVE ENGINEERING PROJECTS
+   ======================================== */
+
+.projects-section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+/* PROJECT FILTERS */
+
+.project-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.project-filters[hidden] {
+    display: none;
+}
+
+.filter-btn {
+    padding: 10px 16px;
+    border: 1px solid rgba(96, 165, 250, 0.20);
+    border-radius: 9px;
+
+    background: rgba(20, 38, 61, 0.65);
+    color: #a9b9ce;
+
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 200ms ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    color: #e0f2fe;
+    background: rgba(59, 130, 246, 0.20);
+    border-color: #60a5fa;
+}
+
+.filter-btn:focus-visible,
+.project-case-study summary:focus-visible {
+    outline: 2px solid #67e8f9;
+    outline-offset: 4px;
+}
+
+.projects-section .project-count {
+    color: #94a3b8;
+    font-size: 0.78rem;
+    margin-bottom: 24px;
+}
+
+/* PROJECT GRID */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 24px;
+}
+
+/* PROJECT CARD */
+
+.engineering-project {
+    position: relative;
+    min-width: 0;
+
+    background: linear-gradient(
+        145deg,
+        #142338,
+        #0b1424
+    );
+
+    border: 1px solid rgba(96, 165, 250, 0.18);
+    border-radius: 20px;
+
+    transition:
+        transform 250ms ease,
+        border-color 250ms ease,
+        box-shadow 250ms ease;
+}
+
+.engineering-project[hidden] {
+    display: none;
+}
+
+.engineering-project:hover {
+    transform: translateY(-4px);
+    border-color: rgba(103, 232, 249, 0.45);
+
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.30),
+        0 0 25px rgba(59, 130, 246, 0.06);
+}
+
+.project-topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px 22px;
+
+    color: #94a3b8;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+}
+
+/* PROJECT STATUS */
+
+.project-status {
+    padding: 5px 10px;
+    border-radius: 20px;
+
+    font-size: 0.67rem;
+    font-weight: 600;
+    letter-spacing: 0;
+}
+
+.project-status.live {
+    background: rgba(16, 185, 129, 0.10);
+    color: #6ee7b7;
+    border: 1px solid rgba(16, 185, 129, 0.25);
+}
+
+.project-status.developing {
+    background: rgba(59, 130, 246, 0.12);
+    color: #93c5fd;
+    border: 1px solid rgba(59, 130, 246, 0.25);
+}
+
+.project-status.planned,
+.project-status.completed {
+    background: rgba(148, 163, 184, 0.10);
+    color: #cbd5e1;
+    border: 1px solid rgba(148, 163, 184, 0.20);
+}
+
+/* ========================================
+   ANIMATED SYSTEM ARCHITECTURE
+   ======================================== */
+
+.project-visual {
+    position: relative;
+    overflow: hidden;
+
+    padding: 26px 16px;
+    margin: 0 18px;
+
+    border: 1px solid rgba(96, 165, 250, 0.15);
+    border-radius: 12px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(37, 99, 235, 0.14),
+            transparent 75%
+        ),
+        linear-gradient(
+            rgba(96, 165, 250, 0.04) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(96, 165, 250, 0.04) 1px,
+            transparent 1px
+        ),
+        #080f1c;
+
+    background-size: auto, 20px 20px, 20px 20px, auto;
+}
+
+.architecture-label {
+    display: block;
+    text-align: center;
+
+    color: #93c5fd;
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+
+    margin-bottom: 28px;
+}
+
+.architecture-flow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.architecture-node {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 55px;
+    padding: 8px 5px;
+
+    border: 1px solid #365c85;
+    border-radius: 8px;
+
+    background: #142b46;
+    color: #dbeafe;
+
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.architecture-connector {
+    position: relative;
+    overflow: hidden;
+
+    width: 22px;
+    height: 2px;
+    flex-shrink: 0;
+
+    background: rgba(96, 165, 250, 0.35);
+}
+
+.architecture-connector::after {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 8px;
+    height: 2px;
+
+    background: #67e8f9;
+    box-shadow: 0 0 8px #67e8f9;
+
+    animation: architecture-signal 1.8s linear infinite;
+    animation-play-state: paused;
+}
+
+.architecture-connector:nth-of-type(4)::after {
+    animation-delay: -0.8s;
+}
+
+/* Animate when the visitor interacts with a project */
+
+.engineering-project:hover
+.architecture-connector::after,
+.engineering-project:focus-within
+.architecture-connector::after {
+    animation-play-state: running;
+}
+
+@keyframes architecture-signal {
+    from {
+        transform: translateX(-8px);
+    }
+
+    to {
+        transform: translateX(24px);
+    }
+}
+
+.architecture-caption {
+    margin-top: 24px;
+
+    color: #94a3b8;
+    font-size: 0.65rem;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* ========================================
+   PROJECT CONTENT
+   ======================================== */
+
+.project-content {
+    padding: 24px;
+}
+
+.project-content h3 {
+    color: #f1f5f9;
+    font-size: 1.5rem;
+    letter-spacing: -0.03em;
+    margin: 0 0 6px;
+}
+
+.project-content .project-subtitle {
+    color: #93c5fd;
+    font-size: 0.86rem;
+    font-weight: 600;
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.project-content .project-description {
+    color: #a9b9ce;
+    font-size: 0.88rem;
+    line-height: 1.75;
+    margin-bottom: 20px;
+}
+
+/* BUSINESS OUTCOMES */
+
+.project-metrics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 18px 0 8px;
+}
+
+.project-metrics > div {
+    background: rgba(59, 130, 246, 0.08);
+    border: 1px solid rgba(96, 165, 250, 0.15);
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.project-metrics strong {
+    display: block;
+
+    color: #7dd3fc;
+    font-size: 1.8rem;
+    font-weight: 750;
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+.project-metrics span {
+    color: #a9b9ce;
+    font-size: 0.73rem;
+}
+
+.project-content .metric-note {
+    color: #94a3b8;
+    font-size: 0.7rem;
+    margin-bottom: 18px;
+}
+
+.project-highlight {
+    padding: 12px 14px;
+    margin: 18px 0;
+
+    color: #bfdbfe;
+    font-size: 0.76rem;
+    font-weight: 600;
+
+    background: rgba(59, 130, 246, 0.08);
+    border-left: 2px solid #60a5fa;
+    border-radius: 0 8px 8px 0;
+}
+
+/* ========================================
+   TECHNOLOGY TAGS
+   ======================================== */
+
+.technology-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 20px 0;
+}
+
+.technology-tags span {
+    padding: 5px 10px;
+
+    background: rgba(59, 130, 246, 0.08);
+    border: 1px solid rgba(96, 165, 250, 0.16);
+    border-radius: 6px;
+
+    color: #bfdbfe;
+    font-size: 0.68rem;
+
+    transition:
+        background 200ms ease,
+        border-color 200ms ease;
+}
+
+.technology-tags span:hover {
+    background: rgba(59, 130, 246, 0.18);
+    border-color: #60a5fa;
+}
+
+/* ========================================
+   EXPANDABLE ENGINEERING CASE STUDIES
+   ======================================== */
+
+.project-case-study {
+    border-top: 1px solid rgba(96, 165, 250, 0.15);
+    margin-top: 22px;
+}
+
+.project-case-study summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    padding: 18px 0;
+
+    color: #93c5fd;
+    font-weight: 600;
+    font-size: 0.82rem;
+
+    cursor: pointer;
+    list-style: none;
+}
+
+.project-case-study summary::-webkit-details-marker {
+    display: none;
+}
+
+.project-case-study summary::after {
+    content: "+";
+    font-size: 1.2rem;
+    color: #67e8f9;
+}
+
+.project-case-study[open] summary::after {
+    content: "\2212";
+}
+
+.case-study-content {
+    padding: 4px 0 18px;
+}
+
+.project-case-study[open] .case-study-content {
+    animation: case-study-reveal 300ms ease-out;
+}
+
+.case-study-content h4 {
+    color: #dbeafe;
+    font-size: 0.88rem;
+    margin: 18px 0 8px;
+}
+
+.case-study-content p,
+.case-study-content ul,
+.case-study-content ol {
+    color: #a9b9ce;
+    font-size: 0.83rem;
+    line-height: 1.8;
+}
+
+.case-study-content ul,
+.case-study-content ol {
+    padding-left: 19px;
+}
+
+.case-study-content li {
+    margin-bottom: 7px;
+}
+
+@keyframes case-study-reveal {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.project-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.project-actions .btn {
+    font-size: 0.78rem;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+@media (max-width: 800px) {
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .project-content {
+        padding: 18px;
+    }
+
+    .project-topline {
+        padding: 16px 18px;
+    }
+
+    .project-visual {
+        margin: 0 12px;
+        padding: 22px 12px;
+    }
+
+    .architecture-node {
+        font-size: 0.65rem;
+    }
+
+    .architecture-connector {
+        width: 14px;
+    }
+
+    .project-content h3 {
+        font-size: 1.3rem;
+    }
+
+    .filter-btn {
+        font-size: 0.72rem;
+        padding: 8px 12px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .engineering-project,
+    .filter-btn,
+    .technology-tags span {
+        transition: none;
+    }
+
+    .engineering-project:hover {
+        transform: none;
+    }
+
+    .architecture-connector::after,
+    .project-case-study[open] .case-study-content {
+        animation: none;
+    }
+}

@@ -9,9 +9,10 @@
   name="description"
   content="Systems Analyst and aspiring Software Engineer specializing in software development, enterprise systems, database management, cloud infrastructure and business automation."
 />
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="css/hero.css" />
-    <link rel="stylesheet" href="css/about.css" />
+      <link rel="stylesheet" href="style.css" />
+      <link rel="stylesheet" href="css/hero.css" />
+      <link rel="stylesheet" href="css/about.css" />
+      <link rel="stylesheet" href="css/projects.css" />
   </head>
   <body>
     <header class="navbar">
@@ -625,51 +626,841 @@
       </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section id="projects" class="section fade-in">
-      <h2>Projects</h2>
 
-      <div class="grid">
-        <div class="card project">
-          <h3>Cloud Web Deployment Demo</h3>
-          <p>
-            Designed and deployed a full-stack web application on cloud
-            infrastructure For ASP Global Technologies.
-          </p>
-          <ul>
-            <li>Configured VM instance &amp; networking</li>
-            <li>Implemented firewall rules (HTTP/HTTPS)</li>
-            <li>Optimized performance &amp; uptime</li>
-          </ul>
-          <span>Tech: Google Cloud, HTML, CSS, JavaScript</span>
+<!-- ========================================
+     FEATURED ENGINEERING PROJECTS
+     ======================================== -->
+
+<section id="projects" class="section projects-section fade-in">
+
+  <div class="section-heading">
+    <span class="section-eyebrow">
+      SELECTED ENGINEERING PROJECTS
+    </span>
+
+    <h2>From Requirements to Real-World Solutions.</h2>
+
+    <p>
+      Explore the software applications, enterprise systems,
+      technical integrations, and engineering decisions
+      behind my work.
+    </p>
+  </div>
+
+  <!-- PROJECT FILTERS -->
+
+  <div
+    class="project-filters"
+    role="group"
+    aria-label="Filter projects"
+    hidden
+  >
+    <button class="filter-btn active"
+      data-filter="all" aria-pressed="true" type="button">
+      All Projects
+    </button>
+
+    <button class="filter-btn"
+      data-filter="fullstack" aria-pressed="false" type="button">
+      Full Stack
+    </button>
+
+    <button class="filter-btn"
+      data-filter="systems" aria-pressed="false" type="button">
+      Systems
+    </button>
+
+    <button class="filter-btn"
+      data-filter="security" aria-pressed="false" type="button">
+      Security
+    </button>
+
+    <button class="filter-btn"
+      data-filter="cloud" aria-pressed="false" type="button">
+      Cloud
+    </button>
+
+    <button class="filter-btn"
+      data-filter="automation" aria-pressed="false" type="button">
+      Automation
+    </button>
+
+    <button class="filter-btn"
+      data-filter="api" aria-pressed="false" type="button">
+      API Integration
+    </button>
+  </div>
+
+  <p id="project-count" class="project-count" aria-live="polite">
+    Showing 7 projects
+  </p>
+
+  <div class="projects-grid">
+
+    <!-- PROJECT 01: UPDOWN LIGHTING -->
+
+    <article
+      class="engineering-project"
+      data-category="fullstack systems api automation"
+    >
+
+      <div class="project-topline">
+        <span>01 / CLIENT PROJECT</span>
+        <span class="project-status live">Live</span>
+      </div>
+
+      <div class="project-visual">
+        <span class="architecture-label">
+          SYSTEM ARCHITECTURE
+        </span>
+
+        <div class="architecture-flow">
+          <span class="architecture-node">Website</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">REST API</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Database</span>
         </div>
 
-        <div class="card project">
-          <h3>Collaborative Application (CookGenie)</h3>
-          <p>
-            Built a team-based application with backend logic and user
-            interaction.
-          </p>
-          <ul>
-            <li>Developed backend functionality</li>
-            <li>Collaborated using Git workflows</li>
-            <li>Debugged and tested features</li>
-          </ul>
-          <span>Tech: Python, JavaScript</span>
-        </div>
-
-        <div class="card project">
-          <h3>UI Optimization Project</h3>
-          <p>Enhanced application performance and user experience.</p>
-          <ul>
-            <li>Improved UI responsiveness</li>
-            <li>Reduced load times</li>
-            <li>Fixed bugs and usability issues</li>
-          </ul>
-          <span>Tech: HTML, CSS, JavaScript</span>
+        <div class="architecture-caption">
+          PostgreSQL · Dashboard · Email Notifications
         </div>
       </div>
-    </section>
+
+      <div class="project-content">
+
+        <h3>Updown Lighting</h3>
+
+        <p class="project-subtitle">
+          Full-Stack Business &amp; Lead Management Platform
+        </p>
+
+        <p class="project-description">
+          Designed, developed, deployed, and upgraded a
+          business website for a professional lighting
+          installation company in Minnesota.
+        </p>
+
+        <div class="project-metrics">
+          <div>
+            <strong>22</strong>
+            <span>Quote requests</span>
+          </div>
+
+          <div>
+            <strong>15</strong>
+            <span>Reviews displayed</span>
+          </div>
+        </div>
+
+        <p class="metric-note">
+          Reported results as of November 2026.
+        </p>
+
+        <div class="technology-tags">
+          <span>JavaScript</span>
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>Node.js</span>
+          <span>Express.js</span>
+          <span>PostgreSQL</span>
+          <span>Supabase</span>
+          <span>REST API</span>
+          <span>Resend</span>
+          <span>Google Places API</span>
+          <span>Vercel</span>
+          <span>GitHub</span>
+        </div>
+
+        <details class="project-case-study">
+
+          <summary>Explore Engineering Case Study</summary>
+
+          <div class="case-study-content">
+
+            <h4>Business Problem</h4>
+
+            <p>
+              Customer inquiries were managed through
+              spreadsheets, limiting centralized data
+              management and operational visibility.
+            </p>
+
+            <h4>Technical Solution</h4>
+
+            <ul>
+              <li>
+                Migrated customer lead storage from
+                spreadsheets to PostgreSQL using Supabase.
+              </li>
+
+              <li>
+                Developed administrative dashboards
+                for managing quotes and customer messages.
+              </li>
+
+              <li>
+                Implemented quote status management.
+              </li>
+
+              <li>
+                Created gallery management functionality
+                for image and video uploads.
+              </li>
+
+              <li>
+                Integrated Google Places API for customer reviews.
+              </li>
+
+              <li>
+                Integrated Resend for automated email notifications.
+              </li>
+
+              <li>
+                Implemented XML sitemaps, robots.txt,
+                and search engine optimization improvements.
+              </li>
+            </ul>
+
+            <h4>Business Impact</h4>
+
+            <p>
+              Centralized customer information, simplified
+              inquiry management, and enabled online lead
+              generation through a database-driven platform.
+            </p>
+
+          </div>
+
+        </details>
+
+        <div class="project-actions">
+          <a
+            href="https://updownlighting.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn outline"
+          >
+            Visit Live Website &#8599;
+          </a>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- PROJECT 02: JAMROK HOLDINGS -->
+
+    <article
+      class="engineering-project"
+      data-category="fullstack systems api cloud"
+    >
+
+      <div class="project-topline">
+        <span>02 / CLIENT PROJECT</span>
+        <span class="project-status live">Live</span>
+      </div>
+
+      <div class="project-visual">
+        <span class="architecture-label">
+          SYSTEM ARCHITECTURE
+        </span>
+
+        <div class="architecture-flow">
+          <span class="architecture-node">Next.js</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Auth</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">CRM</span>
+        </div>
+
+        <div class="architecture-caption">
+          Supabase · PostgreSQL · Session Management
+        </div>
+      </div>
+
+      <div class="project-content">
+
+        <h3>JamRok Holdings</h3>
+
+        <p class="project-subtitle">
+          Corporate Digital Platform &amp; CRM Portal
+        </p>
+
+        <p class="project-description">
+          Developed a corporate website with business inquiry
+          management and an authenticated CRM portal for a
+          diversified holding company.
+        </p>
+
+        <div class="project-highlight">
+          Production Authentication &amp; CRM Integration
+        </div>
+
+        <div class="technology-tags">
+          <span>React</span>
+          <span>Next.js</span>
+          <span>TypeScript</span>
+          <span>JavaScript</span>
+          <span>Tailwind CSS</span>
+          <span>Supabase</span>
+          <span>PostgreSQL</span>
+          <span>REST API</span>
+          <span>Vercel</span>
+          <span>GitHub</span>
+        </div>
+
+        <details class="project-case-study">
+
+          <summary>Explore Engineering Case Study</summary>
+
+          <div class="case-study-content">
+
+            <h4>Business Problem</h4>
+
+            <p>
+              Establish a corporate digital presence with
+              centralized customer inquiry management.
+            </p>
+
+            <h4>Technical Solution</h4>
+
+            <ul>
+              <li>
+                Developed responsive corporate interfaces
+                and reusable application components.
+              </li>
+
+              <li>
+                Implemented structured application routing.
+              </li>
+
+              <li>
+                Integrated Supabase authentication and
+                PostgreSQL database services.
+              </li>
+
+              <li>
+                Developed a CRM portal for business inquiries.
+              </li>
+
+              <li>
+                Resolved production authentication issues
+                involving SSR and session cookies.
+              </li>
+
+              <li>
+                Configured DNS, custom domains,
+                and production deployment.
+              </li>
+            </ul>
+
+            <h4>Engineering Challenge</h4>
+
+            <p>
+              Diagnosed and resolved authentication issues
+              between server-side rendering, session
+              management, and the production environment.
+            </p>
+
+          </div>
+
+        </details>
+
+        <div class="project-actions">
+          <a
+            href="https://jamrokholdings.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn outline"
+          >
+            Visit Live Website &#8599;
+          </a>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- PROJECT 03: NEWERA TECHNOLOGIES -->
+
+    <article
+      class="engineering-project"
+      data-category="fullstack systems security api automation"
+    >
+
+      <div class="project-topline">
+        <span>03 / BUSINESS PLATFORM</span>
+        <span class="project-status developing">
+          In Development
+        </span>
+      </div>
+
+      <div class="project-visual">
+        <span class="architecture-label">
+          APPLICATION SECURITY ARCHITECTURE
+        </span>
+
+        <div class="architecture-flow">
+          <span class="architecture-node">Client</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Security</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">API</span>
+        </div>
+
+        <div class="architecture-caption">
+          Redis · Zod · PostgreSQL · Resend
+        </div>
+      </div>
+
+      <div class="project-content">
+
+        <h3>NewERA Technologies</h3>
+
+        <p class="project-subtitle">
+          Secure Business Technology &amp; Lead Management Platform
+        </p>
+
+        <p class="project-description">
+          Developing a modular full-stack platform for
+          technology services, business inquiries,
+          and secure customer lead management.
+        </p>
+
+        <div class="project-highlight">
+          Layered Application Security &amp; Modular Architecture
+        </div>
+
+        <div class="technology-tags">
+          <span>Next.js App Router</span>
+          <span>TypeScript</span>
+          <span>React</span>
+          <span>Tailwind CSS</span>
+          <span>PostgreSQL</span>
+          <span>Supabase</span>
+          <span>Upstash Redis</span>
+          <span>Zod</span>
+          <span>Node.js Crypto</span>
+          <span>REST API</span>
+          <span>Resend</span>
+          <span>Vercel</span>
+          <span>GitHub</span>
+        </div>
+
+        <details class="project-case-study">
+
+          <summary>Explore Engineering Case Study</summary>
+
+          <div class="case-study-content">
+
+            <h4>Implemented Features</h4>
+
+            <ul>
+              <li>
+                Modular application structure and
+                reusable interface components.
+              </li>
+
+              <li>
+                Dynamic service and project pages.
+              </li>
+
+              <li>
+                Contact and quote request API endpoints.
+              </li>
+
+              <li>
+                Database integration for customer inquiries.
+              </li>
+
+              <li>
+                Redis-based rate limiting.
+              </li>
+
+              <li>
+                HMAC-SHA256 IP address pseudonymization.
+              </li>
+
+              <li>
+                Zod schema validation.
+              </li>
+
+              <li>
+                40,000-byte request-size protection.
+              </li>
+
+              <li>
+                JSON content-type enforcement.
+              </li>
+
+              <li>
+                Automated email notification integration.
+              </li>
+
+              <li>
+                Dependency vulnerability auditing
+                and API endpoint testing.
+              </li>
+            </ul>
+
+            <h4>Engineering Principles</h4>
+
+            <p>
+              Separation of concerns, modular programming,
+              secure credential management, server-side
+              validation, and reusable application logic.
+            </p>
+
+            <h4>Planned Enhancements</h4>
+
+            <ul>
+              <li>Cloudflare Turnstile bot protection.</li>
+              <li>AI-powered lead qualification.</li>
+              <li>Automated proposal generation.</li>
+              <li>Workflow orchestration.</li>
+            </ul>
+
+          </div>
+
+        </details>
+
+      </div>
+    </article>
+
+    <!-- PROJECT 04: AI WORKFLOW -->
+
+    <article
+      class="engineering-project"
+      data-category="automation systems api"
+    >
+
+      <div class="project-topline">
+        <span>04 / SYSTEM DESIGN</span>
+        <span class="project-status planned">Planned</span>
+      </div>
+
+      <div class="project-visual">
+        <span class="architecture-label">
+          PROPOSED AI WORKFLOW
+        </span>
+
+        <div class="architecture-flow">
+          <span class="architecture-node">Lead</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">AI Review</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Proposal</span>
+        </div>
+
+        <div class="architecture-caption">
+          Lead Qualification · Human Approval · Email
+        </div>
+      </div>
+
+      <div class="project-content">
+
+        <h3>AI Lead Management System</h3>
+
+        <p class="project-subtitle">
+          Intelligent Business Workflow Automation
+        </p>
+
+        <p class="project-description">
+          Designing an AI-powered workflow that connects
+          customer inquiries, lead qualification,
+          proposal drafting, and business communication.
+        </p>
+
+        <div class="project-highlight">
+          Proposed Human-in-the-Loop Automation
+        </div>
+
+        <p class="metric-note">
+          Planned technology stack
+        </p>
+
+        <div class="technology-tags">
+          <span>n8n</span>
+          <span>OpenAI API</span>
+          <span>Python</span>
+          <span>TypeScript</span>
+          <span>Next.js</span>
+          <span>PostgreSQL</span>
+          <span>Supabase</span>
+          <span>REST API</span>
+          <span>Resend</span>
+        </div>
+
+        <details class="project-case-study">
+
+          <summary>Explore Proposed System Design</summary>
+
+          <div class="case-study-content">
+
+            <h4>Business Problem</h4>
+
+            <p>
+              Manual lead qualification and proposal
+              preparation can consume valuable business time.
+            </p>
+
+            <h4>Proposed Workflow</h4>
+
+            <ol>
+              <li>Capture customer inquiry.</li>
+              <li>Validate and store customer information.</li>
+              <li>Analyze requirements using an LLM.</li>
+              <li>Classify and score the lead.</li>
+              <li>Generate a draft business proposal.</li>
+              <li>Request human review and approval.</li>
+              <li>Deliver approved communications.</li>
+              <li>Record workflow activity in the CRM.</li>
+            </ol>
+
+            <h4>Expected Benefits</h4>
+
+            <p>
+              Reduce repetitive administrative work,
+              improve lead processing consistency,
+              and support faster customer responses.
+            </p>
+
+            <p class="metric-note">
+              These benefits are design objectives,
+              not measured production results.
+            </p>
+
+          </div>
+
+        </details>
+
+      </div>
+    </article>
+
+    <!-- PROJECT 05: CLOUD DEPLOYMENT -->
+
+    <article
+      class="engineering-project"
+      data-category="cloud security systems"
+    >
+
+      <div class="project-topline">
+        <span>05 / INFRASTRUCTURE</span>
+        <span class="project-status completed">Completed</span>
+      </div>
+
+      <div class="project-visual">
+
+        <span class="architecture-label">
+          CLOUD INFRASTRUCTURE
+        </span>
+
+        <div class="architecture-flow">
+          <span class="architecture-node">Client</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Firewall</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Cloud VM</span>
+        </div>
+
+        <div class="architecture-caption">
+          Networking · Access Control · Deployment
+        </div>
+      </div>
+
+      <div class="project-content">
+
+        <h3>Cloud Application Deployment</h3>
+
+        <p class="project-subtitle">
+          ASP Global Technologies
+        </p>
+
+        <p class="project-description">
+          Designed and deployed a demonstration web
+          application using cloud infrastructure.
+        </p>
+
+        <div class="technology-tags">
+          <span>Google Cloud Platform</span>
+          <span>Linux</span>
+          <span>Virtual Machines</span>
+          <span>Networking</span>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+
+        <details class="project-case-study">
+
+          <summary>Explore Engineering Case Study</summary>
+
+          <div class="case-study-content">
+
+            <h4>Technical Implementation</h4>
+
+            <ul>
+              <li>Configured virtual machine instances.</li>
+              <li>Implemented HTTP/HTTPS firewall rules.</li>
+              <li>Configured networking and access permissions.</li>
+              <li>Supported application deployment.</li>
+              <li>Troubleshot infrastructure configurations.</li>
+            </ul>
+
+          </div>
+
+        </details>
+
+      </div>
+    </article>
+
+    <!-- PROJECT 06: COOKGENIE -->
+
+    <article
+      class="engineering-project"
+      data-category="software"
+    >
+
+      <div class="project-topline">
+        <span>06 / COLLABORATIVE PROJECT</span>
+        <span class="project-status completed">Completed</span>
+      </div>
+
+      <div class="project-visual">
+
+        <span class="architecture-label">
+          COLLABORATIVE SOFTWARE DEVELOPMENT
+        </span>
+
+        <div class="architecture-flow">
+          <span class="architecture-node">User</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">App</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Logic</span>
+        </div>
+
+        <div class="architecture-caption">
+          Backend Development · Testing · Collaboration
+        </div>
+      </div>
+
+      <div class="project-content">
+
+        <h3>CookGenie</h3>
+
+        <p class="project-subtitle">
+          Collaborative Software Application
+        </p>
+
+        <p class="project-description">
+          Team-based software development involving
+          backend functionality, user interaction,
+          and collaborative engineering.
+        </p>
+
+        <div class="technology-tags">
+          <span>Python</span>
+          <span>JavaScript</span>
+          <span>Git</span>
+          <span>GitHub</span>
+        </div>
+
+        <details class="project-case-study">
+
+          <summary>Explore Engineering Case Study</summary>
+
+          <div class="case-study-content">
+
+            <h4>Technical Contributions</h4>
+
+            <ul>
+              <li>Developed backend application functionality.</li>
+              <li>Collaborated using Git workflows.</li>
+              <li>Participated in debugging and testing.</li>
+              <li>Supported application feature improvements.</li>
+            </ul>
+
+          </div>
+
+        </details>
+
+      </div>
+    </article>
+
+    <!-- PROJECT 07: UI OPTIMIZATION -->
+
+    <article
+      class="engineering-project"
+      data-category="software"
+    >
+
+      <div class="project-topline">
+        <span>07 / FRONTEND ENGINEERING</span>
+        <span class="project-status completed">Completed</span>
+      </div>
+
+      <div class="project-visual">
+
+        <span class="architecture-label">
+          APPLICATION OPTIMIZATION
+        </span>
+
+        <div class="architecture-flow">
+          <span class="architecture-node">Analyze</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Improve</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Test</span>
+        </div>
+
+        <div class="architecture-caption">
+          Responsiveness · Usability · Performance
+        </div>
+      </div>
+
+      <div class="project-content">
+
+        <h3>UI &amp; Performance Optimization</h3>
+
+        <p class="project-subtitle">
+          Frontend Application Improvement
+        </p>
+
+        <p class="project-description">
+          Improved application responsiveness,
+          usability, and frontend performance.
+        </p>
+
+        <div class="technology-tags">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+        </div>
+
+        <details class="project-case-study">
+
+          <summary>Explore Engineering Case Study</summary>
+
+          <div class="case-study-content">
+
+            <h4>Technical Contributions</h4>
+
+            <ul>
+              <li>Enhanced responsive application layouts.</li>
+              <li>Resolved frontend bugs.</li>
+              <li>Improved application loading performance.</li>
+              <li>Addressed user interface usability issues.</li>
+            </ul>
+
+          </div>
+
+        </details>
+
+      </div>
+    </article>
+
+  </div>
+</section>
 
     <!-- CONTACT -->
     <section id="contact" class="section fade-in">
@@ -707,5 +1498,6 @@
 <script type="module" src="js/navigation.js"></script>
 <script type="module" src="js/counters.js"></script>
 <script type="module" src="js/reveal.js"></script>
+<script type="module" src="js/projects.js"></script>
   </body>
 </html>
