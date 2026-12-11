@@ -14,6 +14,7 @@
       <link rel="stylesheet" href="css/about.css" />
       <link rel="stylesheet" href="css/projects.css" />
       <link rel="stylesheet" href="css/domino.css" />
+      <link rel="stylesheet" href="css/skills.css" />
   </head>
   <body>
     <header class="navbar">
@@ -565,6 +566,434 @@
     </div>
 
   </div>
+
+</section>
+
+
+<!-- ========================================
+     INTERACTIVE TECHNOLOGY ECOSYSTEM
+     ======================================== -->
+
+<section id="skills" class="section skills-section fade-in">
+
+  <div class="section-heading">
+
+    <span class="section-eyebrow">
+      MY TECHNOLOGY ECOSYSTEM
+    </span>
+
+    <h2>Different Technologies. Connected Expertise.</h2>
+
+    <p>
+      Explore the programming languages, frameworks,
+      enterprise systems, databases, infrastructure,
+      and development tools behind my technical work.
+    </p>
+
+  </div>
+
+  <!-- SKILL CATEGORY FILTERS -->
+
+  <div
+    class="skills-filters"
+    role="group"
+    aria-label="Filter technical skills"
+    hidden
+  >
+
+    <button type="button" class="skill-filter active"
+      data-skill-filter="all" aria-pressed="true">
+      All Technologies
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="programming" aria-pressed="false">
+      Programming
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="frontend" aria-pressed="false">
+      Frontend
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="backend" aria-pressed="false">
+      Backend &amp; APIs
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="database" aria-pressed="false">
+      Databases
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="systems" aria-pressed="false">
+      Enterprise Systems
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="analytics" aria-pressed="false">
+      Data Analytics
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="cloud" aria-pressed="false">
+      Cloud &amp; DevOps
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="security" aria-pressed="false">
+      Security
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="tools" aria-pressed="false">
+      Development Tools
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="learning" aria-pressed="false">
+      Currently Learning
+    </button>
+
+  </div>
+
+  <div class="skills-layout">
+
+    <!-- INTERACTIVE TECHNOLOGY SPHERE -->
+
+    <div class="sphere-panel" id="sphere-panel" hidden>
+
+      <div class="sphere-header">
+        <span class="sphere-indicator"></span>
+
+        INTERACTIVE TECHNOLOGY NETWORK
+      </div>
+
+      <canvas
+        id="technology-sphere"
+        aria-hidden="true"
+      ></canvas>
+
+      <div class="sphere-controls">
+
+        <button type="button"
+          class="sphere-control"
+          id="sphere-left"
+          aria-label="Rotate sphere left">
+          &#8592;
+        </button>
+
+        <button type="button"
+          class="sphere-control"
+          id="sphere-pause">
+          Pause Rotation
+        </button>
+
+        <button type="button"
+          class="sphere-control"
+          id="sphere-right"
+          aria-label="Rotate sphere right">
+          &#8594;
+        </button>
+
+      </div>
+
+      <p class="sphere-instructions">
+        Move your mouse to influence the rotation,
+        or use the controls to explore the sphere.
+      </p>
+
+    </div>
+
+    <!-- TECHNICAL SKILLS DIRECTORY -->
+
+    <div class="skills-directory">
+
+      <div class="skills-directory-header">
+
+        <h3 id="skills-category-title">
+          Technical Skills
+        </h3>
+
+        <p id="skills-count" aria-live="polite">
+          Explore my technical capabilities.
+        </p>
+
+      </div>
+
+      <!-- PROGRAMMING -->
+
+      <article
+        class="skill-group"
+        data-skill-category="programming"
+      >
+
+        <h4>Programming Languages</h4>
+
+        <p>
+          Application development, programming logic,
+          data processing, and problem-solving.
+        </p>
+
+        <div class="skill-tags">
+          <span>Python</span>
+          <span>Java</span>
+          <span>JavaScript</span>
+          <span>TypeScript</span>
+          <span>SQL</span>
+        </div>
+
+      </article>
+
+      <!-- FRONTEND -->
+
+      <article
+        class="skill-group"
+        data-skill-category="frontend"
+      >
+
+        <h4>Frontend Development</h4>
+
+        <p>
+          Responsive interfaces, reusable components,
+          and modern web application development.
+        </p>
+
+        <div class="skill-tags">
+          <span>React</span>
+          <span>Next.js</span>
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>Tailwind CSS</span>
+        </div>
+
+      </article>
+
+      <!-- BACKEND -->
+
+      <article
+        class="skill-group"
+        data-skill-category="backend"
+      >
+
+        <h4>Backend Development &amp; APIs</h4>
+
+        <p>
+          Server-side application logic,
+          API integrations, and web services.
+        </p>
+
+        <div class="skill-tags">
+          <span>Node.js</span>
+          <span>Express.js</span>
+          <span>REST APIs</span>
+          <span>JSON</span>
+          <span>OAuth 2.0</span>
+          <span>Resend</span>
+          <span>Google Places API</span>
+        </div>
+
+      </article>
+
+      <!-- DATABASES -->
+
+      <article
+        class="skill-group"
+        data-skill-category="database"
+      >
+
+        <h4>Databases &amp; Data Management</h4>
+
+        <p>
+          Database integration, relational data,
+          SQL queries, and data migration.
+        </p>
+
+        <div class="skill-tags">
+          <span>PostgreSQL</span>
+          <span>Supabase</span>
+          <span>MySQL</span>
+          <span>MongoDB</span>
+          <span>Firebase</span>
+          <span>Database Design</span>
+          <span>Data Migration</span>
+        </div>
+
+      </article>
+
+      <!-- ENTERPRISE SYSTEMS -->
+
+      <article
+        class="skill-group"
+        data-skill-category="systems"
+      >
+
+        <h4>Systems Analysis &amp; ERP</h4>
+
+        <p>
+          Enterprise applications, business processes,
+          technical support, and system integration.
+        </p>
+
+        <div class="skill-tags">
+          <span>Sage 300</span>
+          <span>ERP Systems</span>
+          <span>Systems Integration</span>
+          <span>Requirements Analysis</span>
+          <span>Technical Troubleshooting</span>
+          <span>Microsoft 365</span>
+          <span>Networking</span>
+        </div>
+
+      </article>
+
+      <!-- ANALYTICS -->
+
+      <article
+        class="skill-group"
+        data-skill-category="analytics"
+      >
+
+        <h4>Business Intelligence &amp; Data Analytics</h4>
+
+        <p>
+          Business reporting, data transformation,
+          exploratory analysis, and visualization.
+        </p>
+
+        <div class="skill-tags">
+          <span>Power BI</span>
+          <span>Tableau</span>
+          <span>Excel</span>
+          <span>Pandas</span>
+          <span>NumPy</span>
+          <span>Matplotlib</span>
+          <span>Seaborn</span>
+          <span>Scikit-learn</span>
+        </div>
+
+      </article>
+
+      <!-- CLOUD -->
+
+      <article
+        class="skill-group"
+        data-skill-category="cloud"
+      >
+
+        <h4>Cloud Computing &amp; DevOps</h4>
+
+        <p>
+          Application deployment, cloud infrastructure,
+          networking, and version control workflows.
+        </p>
+
+        <div class="skill-tags">
+          <span>GCP</span>
+          <span>AWS</span>
+          <span>Vercel</span>
+          <span>Docker</span>
+          <span>Linux</span>
+          <span>Git</span>
+          <span>GitHub</span>
+          <span>GitHub Pages</span>
+          <span>DNS</span>
+          <span>Virtual Machines</span>
+        </div>
+
+      </article>
+
+      <!-- SECURITY -->
+
+      <article
+        class="skill-group"
+        data-skill-category="security"
+      >
+
+        <h4>Application Security</h4>
+
+        <p>
+          API protection, server-side validation,
+          secure configuration, and abuse prevention.
+        </p>
+
+        <div class="skill-tags">
+          <span>Upstash Redis</span>
+          <span>Zod</span>
+          <span>HMAC-SHA256</span>
+          <span>Node.js Crypto</span>
+          <span>Rate Limiting</span>
+          <span>Input Validation</span>
+          <span>HTTP Security Headers</span>
+          <span>Access Control</span>
+          <span>Request-Size Protection</span>
+        </div>
+
+      </article>
+
+      <!-- DEVELOPMENT TOOLS -->
+
+      <article
+        class="skill-group"
+        data-skill-category="tools"
+      >
+
+        <h4>Development &amp; Productivity Tools</h4>
+
+        <p>
+          Software testing, debugging, collaboration,
+          and technical development workflows.
+        </p>
+
+        <div class="skill-tags">
+          <span>VS Code</span>
+          <span>Postman</span>
+          <span>cURL</span>
+          <span>npm</span>
+          <span>Jupyter Notebook</span>
+          <span>Google Colab</span>
+          <span>AnyDesk</span>
+          <span>Slack</span>
+        </div>
+
+      </article>
+
+      <!-- CURRENTLY LEARNING -->
+
+      <article
+        class="skill-group learning-group"
+        data-skill-category="learning"
+      >
+
+        <h4>Currently Learning &amp; Expanding</h4>
+
+        <p>
+          Continuing to develop my software engineering
+          foundations and intelligent automation capabilities.
+        </p>
+
+        <div class="skill-tags">
+          <span>n8n</span>
+          <span>OpenAI API</span>
+          <span>LLM Agents</span>
+          <span>AI Workflow Automation</span>
+          <span>Data Structures</span>
+          <span>Algorithms</span>
+          <span>Object-Oriented Programming</span>
+          <span>System Design</span>
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+  <p class="skills-disclaimer">
+    Technologies reflect a combination of professional,
+    project-based, academic, and independent learning experience.
+  </p>
 
 </section>
 
@@ -1719,5 +2148,6 @@
 <script type="module" src="js/reveal.js"></script>
 <script type="module" src="js/projects.js"></script>
 <script type="module" src="js/domino.js"></script>
+<script type="module" src="js/skills.js"></script>
   </body>
 </html>

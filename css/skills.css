@@ -1,0 +1,371 @@
+
+/* ========================================
+   TECHNOLOGY ECOSYSTEM
+   ======================================== */
+
+.skills-section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+/* SKILL FILTERS */
+
+.skills-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 28px;
+}
+
+.skills-filters[hidden],
+.sphere-panel[hidden],
+.skill-group[hidden],
+.sphere-control[hidden] {
+    display: none;
+}
+
+.skill-filter {
+    padding: 10px 15px;
+
+    background: rgba(20, 38, 61, 0.65);
+    border: 1px solid rgba(96, 165, 250, 0.20);
+    border-radius: 8px;
+
+    color: #a9b9ce;
+    font: inherit;
+    font-size: 0.78rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 200ms ease,
+        border-color 200ms ease,
+        color 200ms ease;
+}
+
+.skill-filter:hover,
+.skill-filter.active {
+    background: rgba(59, 130, 246, 0.18);
+    border-color: #60a5fa;
+    color: #dbeafe;
+}
+
+.skill-filter:focus-visible,
+.sphere-control:focus-visible {
+    outline: 2px solid #67e8f9;
+    outline-offset: 4px;
+}
+
+/* ========================================
+   SKILLS LAYOUT
+   ======================================== */
+
+.skills-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 28px;
+}
+
+.skills-layout.sphere-enabled {
+    grid-template-columns:
+        minmax(0, 1.1fr)
+        minmax(0, 0.9fr);
+}
+
+/* ========================================
+   INTERACTIVE SPHERE PANEL
+   ======================================== */
+
+.sphere-panel {
+    position: sticky;
+    top: 110px;
+    min-width: 0;
+    overflow: hidden;
+
+    padding: 24px;
+    border-radius: 22px;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(37, 99, 235, 0.17),
+            transparent 75%
+        ),
+        linear-gradient(
+            rgba(96, 165, 250, 0.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(96, 165, 250, 0.035) 1px,
+            transparent 1px
+        ),
+        #0a1323;
+
+    background-size:
+        auto,
+        24px 24px,
+        24px 24px,
+        auto;
+
+    border: 1px solid rgba(96, 165, 250, 0.22);
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+.sphere-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    color: #93c5fd;
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    font-weight: 700;
+    text-align: center;
+}
+
+.sphere-indicator {
+    width: 6px;
+    height: 6px;
+    flex-shrink: 0;
+
+    background: #34d399;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #34d399;
+}
+
+/* CANVAS */
+
+#technology-sphere {
+    display: block;
+    width: 100%;
+    height: 370px;
+    margin: 16px auto;
+    touch-action: pan-y;
+}
+
+/* ========================================
+   SPHERE CONTROLS
+   ======================================== */
+
+.sphere-controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.sphere-control {
+    padding: 9px 15px;
+
+    background: #142b46;
+    border: 1px solid #365c85;
+    border-radius: 8px;
+
+    color: #bfdbfe;
+    font: inherit;
+    font-size: 0.75rem;
+
+    cursor: pointer;
+}
+
+.sphere-control:hover {
+    background: #1c3957;
+    border-color: #67e8f9;
+}
+
+.sphere-panel .sphere-instructions {
+    margin: 18px 0 0;
+
+    color: #94a3b8;
+    font-size: 0.72rem;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* ========================================
+   SKILLS DIRECTORY
+   ======================================== */
+
+.skills-directory {
+    min-width: 0;
+    display: grid;
+    gap: 14px;
+}
+
+.skills-directory-header {
+    padding: 4px 0 8px;
+}
+
+.skills-directory-header h3 {
+    color: #e2e8f0;
+    font-size: 1.2rem;
+    margin: 0 0 6px;
+}
+
+.skills-directory-header p {
+    color: #94a3b8;
+    font-size: 0.78rem;
+    margin: 0;
+}
+
+/* SKILL GROUP CARDS */
+
+.skill-group {
+    min-width: 0;
+    padding: 22px;
+
+    background: rgba(20, 38, 61, 0.65);
+    border: 1px solid rgba(96, 165, 250, 0.15);
+    border-radius: 14px;
+
+    transition:
+        border-color 220ms ease,
+        background 220ms ease;
+}
+
+.skill-group:hover {
+    border-color: rgba(96, 165, 250, 0.45);
+    background: rgba(28, 57, 87, 0.45);
+}
+
+.skill-group h4 {
+    color: #dbeafe;
+    font-size: 0.98rem;
+    margin: 0 0 8px;
+}
+
+.skill-group p {
+    color: #a9b9ce;
+    font-size: 0.82rem;
+    line-height: 1.7;
+    margin: 0 0 16px;
+}
+
+/* TECHNOLOGY TAGS */
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.skill-tags span {
+    padding: 6px 10px;
+
+    color: #bfdbfe;
+    font-size: 0.72rem;
+    overflow-wrap: anywhere;
+
+    background: rgba(59, 130, 246, 0.09);
+    border: 1px solid rgba(96, 165, 250, 0.18);
+    border-radius: 6px;
+
+    transition:
+        background 200ms ease,
+        border-color 200ms ease;
+}
+
+.skill-tags span:hover {
+    background: rgba(59, 130, 246, 0.20);
+    border-color: #60a5fa;
+}
+
+/* CURRENTLY LEARNING */
+
+.learning-group {
+    border-color: rgba(129, 140, 248, 0.35);
+    background: rgba(99, 102, 241, 0.06);
+}
+
+.learning-group h4 {
+    color: #c7d2fe;
+}
+
+.learning-group .skill-tags span {
+    color: #c7d2fe;
+    background: rgba(99, 102, 241, 0.10);
+    border-color: rgba(129, 140, 248, 0.25);
+}
+
+.skills-section .skills-disclaimer {
+    color: #94a3b8;
+    font-size: 0.75rem;
+    line-height: 1.7;
+    margin: 28px 0 0;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+@media (max-width: 920px) {
+
+    .skills-layout.sphere-enabled {
+        grid-template-columns: 1fr;
+    }
+
+    .sphere-panel {
+        position: relative;
+        top: auto;
+    }
+
+    #technology-sphere {
+        height: 340px;
+    }
+
+    .skills-directory {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .skills-directory-header {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .skills-section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .sphere-panel {
+        padding: 18px 12px;
+        border-radius: 18px;
+    }
+
+    #technology-sphere {
+        height: 290px;
+    }
+
+    .skills-directory {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-group {
+        padding: 18px;
+    }
+
+    .skill-filter {
+        font-size: 0.71rem;
+        padding: 8px 11px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .skill-filter,
+    .skill-group,
+    .skill-tags span {
+        transition: none;
+    }
+}
