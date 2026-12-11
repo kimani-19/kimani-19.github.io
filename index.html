@@ -3,10 +3,120 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Kimani Andrew Munn | Systems Analyst &amp; Software Development</title>
+
+<meta
+  name="description"
+  content="Systems Analyst and aspiring Software Engineer specializing in software development, enterprise systems, database management, cloud infrastructure and business automation."
+/>
+      <link rel="stylesheet" href="style.css" />
+      <link rel="stylesheet" href="css/hero.css" />
+      <link rel="stylesheet" href="css/about.css" />
+      <link rel="stylesheet" href="css/projects.css" />
+      <link rel="stylesheet" href="css/domino.css" />
+      <link rel="stylesheet" href="css/skills.css" />
+      <link rel="stylesheet" href="css/experience.css" />
+      <link rel="stylesheet" href="css/terminal.css" />
+      <link rel="stylesheet" href="css/background.css" />
   </head>
   <body>
+
+<!-- ========================================
+     AMBIENT DOMINO BACKGROUND
+     ======================================== -->
+
+<div
+  class="ambient-background"
+  id="ambient-background"
+  aria-hidden="true"
+>
+  <div class="ambient-grid"></div>
+
+  <div class="ambient-glow glow-one"></div>
+  <div class="ambient-glow glow-two"></div>
+  <!-- Connected particle network -->
+
+  <canvas
+    id="particle-network"
+    class="particle-network"
+    aria-hidden="true"
+  ></canvas>
+
+  <div class="floating-dominoes">
+
+    <span class="floating-domino"
+      style="--x: 4%; --y: 12%; --size: 42px;
+      --rotation: -35deg; --duration: 18s; --delay: -4s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 20%; --y: 5%; --size: 28px;
+      --rotation: 25deg; --duration: 22s; --delay: -9s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 45%; --y: 14%; --size: 34px;
+      --rotation: -65deg; --duration: 25s; --delay: -12s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 72%; --y: 8%; --size: 38px;
+      --rotation: 45deg; --duration: 19s; --delay: -6s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 91%; --y: 20%; --size: 48px;
+      --rotation: -20deg; --duration: 24s; --delay: -10s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 12%; --y: 40%; --size: 32px;
+      --rotation: 50deg; --duration: 21s; --delay: -8s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 35%; --y: 48%; --size: 25px;
+      --rotation: -40deg; --duration: 26s; --delay: -15s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 64%; --y: 42%; --size: 44px;
+      --rotation: 30deg; --duration: 20s; --delay: -5s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 85%; --y: 54%; --size: 30px;
+      --rotation: -55deg; --duration: 23s; --delay: -11s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 3%; --y: 75%; --size: 50px;
+      --rotation: 15deg; --duration: 24s; --delay: -7s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 26%; --y: 82%; --size: 35px;
+      --rotation: -25deg; --duration: 19s; --delay: -12s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 53%; --y: 72%; --size: 30px;
+      --rotation: 60deg; --duration: 27s; --delay: -16s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 77%; --y: 85%; --size: 42px;
+      --rotation: -45deg; --duration: 22s; --delay: -9s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 94%; --y: 78%; --size: 28px;
+      --rotation: 35deg; --duration: 25s; --delay: -14s;">
+    </span>
+
+  </div>
+</div>
+
     <header class="navbar">
       <div class="navbar-inner">
         <div class="brand">
@@ -14,16 +124,31 @@
           <div class="brand-text">
             <div class="brand-name">Kimani Andrew Munn</div>
             <div class="brand-title">
-              Cloud Engineer | Cybersecurity Analyst
+                Systems Analyst | Aspiring Software Engineer
             </div>
           </div>
         </div>
-
-        <nav class="nav" aria-label="Primary navigation">
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav
+          class="nav"
+          id="primary-navigation"
+          aria-label="Primary navigation"
+        >
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
-          <a href="#cloud">Cloud</a>
           <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#terminal">Terminal</a>
           <a href="#contact">Contact</a>
         </nav>
 
@@ -41,13 +166,45 @@
     <!-- HERO -->
     <section class="hero">
       <div class="hero-text">
-        <h1>Cloud Engineer | Cybersecurity Analyst</h1>
+        <div class="hero-eyebrow">
+  <span class="status-dot"></span>
+  SYSTEMS ANALYSIS &amp; SOFTWARE ENGINEERING
+</div>
 
+<h1>
+  Building Software.
+  <span class="gradient-text">Connecting Systems.</span>
+  Solving Problems.
+</h1>
+
+<p class="hero-role">
+  Systems Analyst | Aspiring Software Engineer
+</p>
+
+<p>
+  Master's graduate in Computer Science with hands-on
+  experience in full-stack software development,
+  enterprise systems, database management, cloud
+  infrastructure and business automation.
+</p>
+
+<p>
+  Transforming business requirements into secure,
+  reliable and scalable technology solutions.
+</p>
         <p></p>
         <p></p>
         <p></p>
 
         <div class="hero-buttons">
+          <button
+            type="button"
+            class="background-toggle"
+            id="background-toggle"
+            hidden
+          >
+            Pause Background Animation
+          </button>
           <a href="#projects" class="btn">View Work</a>
           <div
             class="resume-preview-trigger"
@@ -86,130 +243,2477 @@
         </div>
       </div>
 
-      <div class="hero-media">
-        <img src="Profile-image.jpeg" alt="Kimani Munn" loading="lazy" />
+      
+<div class="hero-media">
+  <div class="network-panel" id="technology-network">
+
+    <div class="network-header">
+      <span class="network-indicator"></span>
+      INTERCONNECTED TECHNOLOGY SYSTEMS
+    </div>
+
+    <div class="network-grid">
+
+      <!-- Animated network connections -->
+
+      <svg
+        class="network-connections"
+        viewBox="0 0 300 300"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <g class="network-lines">
+          <path d="M150 150 L50 50" />
+          <path d="M150 150 L150 50" />
+          <path d="M150 150 L250 50" />
+          <path d="M150 150 L50 150" />
+          <path d="M150 150 L250 150" />
+          <path d="M150 150 L50 250" />
+          <path d="M150 150 L150 250" />
+          <path d="M150 150 L250 250" />
+        </g>
+
+        <g class="network-signals">
+          <path pathLength="100" d="M150 150 L50 50" />
+          <path pathLength="100" d="M150 150 L150 50" />
+          <path pathLength="100" d="M150 150 L250 50" />
+          <path pathLength="100" d="M150 150 L50 150" />
+          <path pathLength="100" d="M150 150 L250 150" />
+          <path pathLength="100" d="M150 150 L50 250" />
+          <path pathLength="100" d="M150 150 L150 250" />
+          <path pathLength="100" d="M150 150 L250 250" />
+        </g>
+      </svg>
+
+      <!-- Technology nodes -->
+
+      <button
+        type="button"
+        class="tech-node active"
+        data-tech="Frontend Development"
+        data-description="Building responsive interfaces and reusable application components with React, Next.js, TypeScript and Tailwind CSS."
+        aria-pressed="true"
+      >
+        <span>React</span>
+        <small>Frontend</small>
+      </button>
+
+      <button
+        type="button"
+        class="tech-node"
+        data-tech="Programming"
+        data-description="Developing programming, problem-solving and automation skills using Python, Java and TypeScript."
+        aria-pressed="false"
+      >
+        <span>Python</span>
+        <small>Programming</small>
+      </button>
+
+      <button
+        type="button"
+        class="tech-node"
+        data-tech="Cloud Infrastructure"
+        data-description="Application deployment, virtual machines, networking and cloud infrastructure using GCP and Vercel."
+        aria-pressed="false"
+      >
+        <span>Cloud</span>
+        <small>Infrastructure</small>
+      </button>
+
+      <button
+        type="button"
+        class="tech-node"
+        data-tech="Database Management"
+        data-description="Database-driven applications, SQL queries, data migration and PostgreSQL integration using Supabase."
+        aria-pressed="false"
+      >
+        <span>SQL</span>
+        <small>Databases</small>
+      </button>
+
+      <!-- Central profile photograph -->
+
+      <div class="network-profile">
+        <div class="profile-ring"></div>
+
+        <img
+          src="Profile-image.jpeg"
+          alt="Kimani Andrew Munn"
+          fetchpriority="high"
+        />
       </div>
+
+      <button
+        type="button"
+        class="tech-node"
+        data-tech="Enterprise Systems"
+        data-description="Systems analysis, ERP systems, Sage 300, business processes and enterprise application integration."
+        aria-pressed="false"
+      >
+        <span>ERP</span>
+        <small>Sage 300</small>
+      </button>
+
+      <button
+        type="button"
+        class="tech-node"
+        data-tech="Backend Development"
+        data-description="Developing backend services, REST APIs, application logic and integrations using Node.js and Express.js."
+        aria-pressed="false"
+      >
+        <span>Node.js</span>
+        <small>Backend</small>
+      </button>
+
+      <button
+        type="button"
+        class="tech-node"
+        data-tech="AI &amp; Automation"
+        data-description="Exploring n8n, OpenAI APIs, intelligent lead qualification and automated business workflows."
+        aria-pressed="false"
+      >
+        <span>AI</span>
+        <small>Automation</small>
+      </button>
+
+      <button
+        type="button"
+        class="tech-node"
+        data-tech="Business Intelligence"
+        data-description="Business reporting, data analysis and visualization using Power BI, SQL and Excel."
+        aria-pressed="false"
+      >
+        <span>Power BI</span>
+        <small>Analytics</small>
+      </button>
+
+    </div>
+
+    <!-- Dynamic technology information -->
+
+    <div
+      class="network-details"
+      aria-live="polite"
+      aria-atomic="true"
+    >
+      <h3 id="network-tech-title">
+        Frontend Development
+      </h3>
+
+      <p id="network-tech-description">
+        Building responsive interfaces and reusable
+        application components with React, Next.js,
+        TypeScript and Tailwind CSS.
+      </p>
+    </div>
+
+    <div class="network-footer">
+      INTERACT WITH THE TECHNOLOGY NETWORK
+    </div>
+
+  </div>
+</div>
+
     </section>
 
     <!-- ABOUT -->
-    <section id="about" class="section fade-in">
-      <h2>About</h2>
+    
+<!-- PROFESSIONAL ACHIEVEMENTS -->
+
+<section
+  id="achievements"
+  class="section achievements-section fade-in"
+>
+  <div class="section-heading">
+    <span class="section-eyebrow">
+      ENGINEERING WITH PURPOSE
+    </span>
+
+    <h2>Technical Skills. Real Business Impact.</h2>
+
+    <p>
+      Transforming technical knowledge into practical
+      solutions that deliver measurable business value.
+    </p>
+  </div>
+
+  <div class="achievements-grid">
+
+    <article class="achievement-card">
+      <span class="achievement-index">01 / IMPACT</span>
+
+      <div class="achievement-number">
+        <span
+          data-counter="22"
+          aria-hidden="true"
+        >22</span>
+
+        <span class="sr-only">22</span>
+      </div>
+
+      <h3>Quote Requests Generated</h3>
+
       <p>
-        I’m a Master’s graduate in Computer Science with a focus on Cloud
-        Engineering and Cybersecurity. I have experience in deploying
-        applications, configuring cloud infrastructure, and implementing
-        security measures to protect systems. I am passionate about building
-        reliable and secure cloud solutions that solve real-world problems. I am
-        a proud graduate of Florida Atlantic University, where I honed my skills
-        in programming, cloud technologies, and cybersecurity practices. I am
-        eager to apply my knowledge and experience to contribute to innovative
-        projects and grow as a cloud engineer.
+        Updown Lighting
       </p>
-    </section>
 
-    <!-- SKILLS -->
-    <section id="skills" class="section fade-in">
-      <h2>Core Skills</h2>
+      <span class="achievement-detail">
+        As of November 2026
+      </span>
+    </article>
 
-      <div class="grid">
-        <div class="card">
-          <h3>Programming</h3>
-          <p>JavaScript, Python, HTML, CSS</p>
+    <article class="achievement-card">
+      <span class="achievement-index">02 / DEVELOPMENT</span>
+
+      <div class="achievement-number">
+        <span
+          data-counter="2"
+          aria-hidden="true"
+        >2</span>
+
+        <span class="sr-only">2</span>
+      </div>
+
+      <h3>Live Business Platforms</h3>
+
+      <p>
+        Production applications developed
+        for real businesses.
+      </p>
+
+      <span class="achievement-detail">
+        Updown Lighting &amp; JamRok Holdings
+      </span>
+    </article>
+
+    <article class="achievement-card">
+      <span class="achievement-index">03 / INTEGRATION</span>
+
+      <div class="achievement-number">
+        <span
+          data-counter="15"
+          aria-hidden="true"
+        >15</span>
+
+        <span class="sr-only">15</span>
+      </div>
+
+      <h3>Customer Reviews Displayed</h3>
+
+      <p>
+        Integrated customer review data
+        into a business website.
+      </p>
+
+      <span class="achievement-detail">
+        Google Places API
+      </span>
+    </article>
+
+    <article class="achievement-card">
+      <span class="achievement-index">04 / EDUCATION</span>
+
+      <div class="achievement-number">
+        M.S.
+      </div>
+
+      <h3>Computer Science</h3>
+
+      <p>
+        Graduate-level technical education.
+      </p>
+
+      <span class="achievement-detail">
+        Florida Atlantic University
+      </span>
+    </article>
+
+  </div>
+</section>
+
+<!-- ABOUT ME -->
+
+<section id="about" class="section about-section fade-in">
+
+  <div class="section-heading">
+    <span class="section-eyebrow">
+      BEHIND THE TECHNOLOGY
+    </span>
+
+    <h2>
+      Connecting Business Needs with
+      Engineering Solutions.
+    </h2>
+  </div>
+
+  <div class="about-layout">
+
+    <div class="about-content">
+
+      <p class="about-introduction">
+        I'm Kimani Andrew Munn, a Systems Analyst
+        and aspiring Software Engineer with a
+        Master's degree in Computer Science from
+        Florida Atlantic University.
+      </p>
+
+      <p>
+        My technical background combines full-stack
+        software development, enterprise systems,
+        database management, cloud infrastructure,
+        business intelligence, and process automation.
+      </p>
+
+      <p>
+        I have designed, developed, deployed, and
+        maintained real-world business applications,
+        including corporate websites, CRM portals,
+        administrative dashboards, database-driven
+        lead management systems, and automated
+        notification services.
+      </p>
+
+      <p>
+        My professional interests include enterprise
+        resource planning systems, software architecture,
+        systems integration, application security,
+        and intelligent business automation.
+      </p>
+
+      <p>
+        I am committed to continuously improving my
+        software engineering skills while developing
+        secure, maintainable, and reliable technology
+        solutions that address real business challenges.
+      </p>
+
+      <div class="about-actions">
+        <a href="#projects" class="btn">
+          Explore My Work
+        </a>
+
+        <a href="#contact" class="btn outline">
+          Let's Connect
+        </a>
+      </div>
+
+    </div>
+
+    <div class="about-expertise">
+
+      <article class="expertise-card">
+        <span class="expertise-number">01</span>
+
+        <div>
+          <h3>Software Engineering</h3>
+
+          <p>
+            Full-stack applications, backend services,
+            REST APIs, and reusable software components.
+          </p>
+
+          <span class="expertise-stack">
+            React · Next.js · TypeScript · Node.js
+          </span>
+        </div>
+      </article>
+
+      <article class="expertise-card">
+        <span class="expertise-number">02</span>
+
+        <div>
+          <h3>Systems Analysis</h3>
+
+          <p>
+            Enterprise applications, business processes,
+            ERP systems, technical troubleshooting,
+            and systems integration.
+          </p>
+
+          <span class="expertise-stack">
+            Sage 300 · SQL · ERP Systems
+          </span>
+        </div>
+      </article>
+
+      <article class="expertise-card">
+        <span class="expertise-number">03</span>
+
+        <div>
+          <h3>Data &amp; Infrastructure</h3>
+
+          <p>
+            Database-driven applications, business
+            intelligence, cloud deployment, and
+            data management.
+          </p>
+
+          <span class="expertise-stack">
+            PostgreSQL · Supabase · Power BI · GCP
+          </span>
+        </div>
+      </article>
+
+      <article class="expertise-card">
+        <span class="expertise-number">04</span>
+
+        <div>
+          <h3>Security &amp; Automation</h3>
+
+          <p>
+            Secure API development, input validation,
+            automated notifications, and ongoing
+            exploration of AI-powered workflows.
+          </p>
+
+          <span class="expertise-stack">
+            Redis · Zod · Resend · n8n (Learning)
+          </span>
+        </div>
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ========================================
+     INTERACTIVE TECHNOLOGY ECOSYSTEM
+     ======================================== -->
+
+<section id="skills" class="section skills-section fade-in">
+
+  <div class="section-heading">
+
+    <span class="section-eyebrow">
+      MY TECHNOLOGY ECOSYSTEM
+    </span>
+
+    <h2>Different Technologies. Connected Expertise.</h2>
+
+    <p>
+      Explore the programming languages, frameworks,
+      enterprise systems, databases, infrastructure,
+      and development tools behind my technical work.
+    </p>
+
+  </div>
+
+  <!-- SKILL CATEGORY FILTERS -->
+
+  <div
+    class="skills-filters"
+    role="group"
+    aria-label="Filter technical skills"
+    hidden
+  >
+
+    <button type="button" class="skill-filter active"
+      data-skill-filter="all" aria-pressed="true">
+      All Technologies
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="programming" aria-pressed="false">
+      Programming
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="frontend" aria-pressed="false">
+      Frontend
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="backend" aria-pressed="false">
+      Backend &amp; APIs
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="database" aria-pressed="false">
+      Databases
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="systems" aria-pressed="false">
+      Enterprise Systems
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="analytics" aria-pressed="false">
+      Data Analytics
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="cloud" aria-pressed="false">
+      Cloud &amp; DevOps
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="security" aria-pressed="false">
+      Security
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="tools" aria-pressed="false">
+      Development Tools
+    </button>
+
+    <button type="button" class="skill-filter"
+      data-skill-filter="learning" aria-pressed="false">
+      Currently Learning
+    </button>
+
+  </div>
+
+  <div class="skills-layout">
+
+    <!-- INTERACTIVE TECHNOLOGY SPHERE -->
+
+    <div class="sphere-panel" id="sphere-panel" hidden>
+
+      <div class="sphere-header">
+        <span class="sphere-indicator"></span>
+
+        INTERACTIVE TECHNOLOGY NETWORK
+      </div>
+
+      <canvas
+        id="technology-sphere"
+        aria-hidden="true"
+      ></canvas>
+
+      <div class="sphere-controls">
+
+        <button type="button"
+          class="sphere-control"
+          id="sphere-left"
+          aria-label="Rotate sphere left">
+          &#8592;
+        </button>
+
+        <button type="button"
+          class="sphere-control"
+          id="sphere-pause">
+          Pause Rotation
+        </button>
+
+        <button type="button"
+          class="sphere-control"
+          id="sphere-right"
+          aria-label="Rotate sphere right">
+          &#8594;
+        </button>
+
+      </div>
+
+      <p class="sphere-instructions">
+        Move your mouse to influence the rotation,
+        or use the controls to explore the sphere.
+      </p>
+
+    </div>
+
+    <!-- TECHNICAL SKILLS DIRECTORY -->
+
+    <div class="skills-directory">
+
+      <div class="skills-directory-header">
+
+        <h3 id="skills-category-title">
+          Technical Skills
+        </h3>
+
+        <p id="skills-count" aria-live="polite">
+          Explore my technical capabilities.
+        </p>
+
+      </div>
+
+      <!-- PROGRAMMING -->
+
+      <article
+        class="skill-group"
+        data-skill-category="programming"
+      >
+
+        <h4>Programming Languages</h4>
+
+        <p>
+          Application development, programming logic,
+          data processing, and problem-solving.
+        </p>
+
+        <div class="skill-tags">
+          <span>Python</span>
+          <span>Java</span>
+          <span>JavaScript</span>
+          <span>TypeScript</span>
+          <span>SQL</span>
         </div>
 
-        <div class="card">
-          <h3>Cloud</h3>
-          <p>AWS, GCP, VM Deployment, Load Balancers, Networking</p>
+      </article>
+
+      <!-- FRONTEND -->
+
+      <article
+        class="skill-group"
+        data-skill-category="frontend"
+      >
+
+        <h4>Frontend Development</h4>
+
+        <p>
+          Responsive interfaces, reusable components,
+          and modern web application development.
+        </p>
+
+        <div class="skill-tags">
+          <span>React</span>
+          <span>Next.js</span>
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>Tailwind CSS</span>
         </div>
 
-        <div class="card">
-          <h3>Security</h3>
-          <p>Firewalls, Access Control, Network Security</p>
+      </article>
+
+      <!-- BACKEND -->
+
+      <article
+        class="skill-group"
+        data-skill-category="backend"
+      >
+
+        <h4>Backend Development &amp; APIs</h4>
+
+        <p>
+          Server-side application logic,
+          API integrations, and web services.
+        </p>
+
+        <div class="skill-tags">
+          <span>Node.js</span>
+          <span>Express.js</span>
+          <span>REST APIs</span>
+          <span>JSON</span>
+          <span>OAuth 2.0</span>
+          <span>Resend</span>
+          <span>Google Places API</span>
         </div>
 
-        <div class="card">
-          <h3>Tools</h3>
-          <p>Linux, GitHub, VS Code</p>
+      </article>
+
+      <!-- DATABASES -->
+
+      <article
+        class="skill-group"
+        data-skill-category="database"
+      >
+
+        <h4>Databases &amp; Data Management</h4>
+
+        <p>
+          Database integration, relational data,
+          SQL queries, and data migration.
+        </p>
+
+        <div class="skill-tags">
+          <span>PostgreSQL</span>
+          <span>Supabase</span>
+          <span>MySQL</span>
+          <span>MongoDB</span>
+          <span>Firebase</span>
+          <span>Database Design</span>
+          <span>Data Migration</span>
+        </div>
+
+      </article>
+
+      <!-- ENTERPRISE SYSTEMS -->
+
+      <article
+        class="skill-group"
+        data-skill-category="systems"
+      >
+
+        <h4>Systems Analysis &amp; ERP</h4>
+
+        <p>
+          Enterprise applications, business processes,
+          technical support, and system integration.
+        </p>
+
+        <div class="skill-tags">
+          <span>Sage 300</span>
+          <span>ERP Systems</span>
+          <span>Systems Integration</span>
+          <span>Requirements Analysis</span>
+          <span>Technical Troubleshooting</span>
+          <span>Microsoft 365</span>
+          <span>Networking</span>
+        </div>
+
+      </article>
+
+      <!-- ANALYTICS -->
+
+      <article
+        class="skill-group"
+        data-skill-category="analytics"
+      >
+
+        <h4>Business Intelligence &amp; Data Analytics</h4>
+
+        <p>
+          Business reporting, data transformation,
+          exploratory analysis, and visualization.
+        </p>
+
+        <div class="skill-tags">
+          <span>Power BI</span>
+          <span>Tableau</span>
+          <span>Excel</span>
+          <span>Pandas</span>
+          <span>NumPy</span>
+          <span>Matplotlib</span>
+          <span>Seaborn</span>
+          <span>Scikit-learn</span>
+        </div>
+
+      </article>
+
+      <!-- CLOUD -->
+
+      <article
+        class="skill-group"
+        data-skill-category="cloud"
+      >
+
+        <h4>Cloud Computing &amp; DevOps</h4>
+
+        <p>
+          Application deployment, cloud infrastructure,
+          networking, and version control workflows.
+        </p>
+
+        <div class="skill-tags">
+          <span>GCP</span>
+          <span>AWS</span>
+          <span>Vercel</span>
+          <span>Docker</span>
+          <span>Linux</span>
+          <span>Git</span>
+          <span>GitHub</span>
+          <span>GitHub Pages</span>
+          <span>DNS</span>
+          <span>Virtual Machines</span>
+        </div>
+
+      </article>
+
+      <!-- SECURITY -->
+
+      <article
+        class="skill-group"
+        data-skill-category="security"
+      >
+
+        <h4>Application Security</h4>
+
+        <p>
+          API protection, server-side validation,
+          secure configuration, and abuse prevention.
+        </p>
+
+        <div class="skill-tags">
+          <span>Upstash Redis</span>
+          <span>Zod</span>
+          <span>HMAC-SHA256</span>
+          <span>Node.js Crypto</span>
+          <span>Rate Limiting</span>
+          <span>Input Validation</span>
+          <span>HTTP Security Headers</span>
+          <span>Access Control</span>
+          <span>Request-Size Protection</span>
+        </div>
+
+      </article>
+
+      <!-- DEVELOPMENT TOOLS -->
+
+      <article
+        class="skill-group"
+        data-skill-category="tools"
+      >
+
+        <h4>Development &amp; Productivity Tools</h4>
+
+        <p>
+          Software testing, debugging, collaboration,
+          and technical development workflows.
+        </p>
+
+        <div class="skill-tags">
+          <span>VS Code</span>
+          <span>Postman</span>
+          <span>cURL</span>
+          <span>npm</span>
+          <span>Jupyter Notebook</span>
+          <span>Google Colab</span>
+          <span>AnyDesk</span>
+          <span>Slack</span>
+        </div>
+
+      </article>
+
+      <!-- CURRENTLY LEARNING -->
+
+      <article
+        class="skill-group learning-group"
+        data-skill-category="learning"
+      >
+
+        <h4>Currently Learning &amp; Expanding</h4>
+
+        <p>
+          Continuing to develop my software engineering
+          foundations and intelligent automation capabilities.
+        </p>
+
+        <div class="skill-tags">
+          <span>n8n</span>
+          <span>OpenAI API</span>
+          <span>LLM Agents</span>
+          <span>AI Workflow Automation</span>
+          <span>Data Structures</span>
+          <span>Algorithms</span>
+          <span>Object-Oriented Programming</span>
+          <span>System Design</span>
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+  <p class="skills-disclaimer">
+    Technologies reflect a combination of professional,
+    project-based, academic, and independent learning experience.
+  </p>
+
+</section>
+
+<!-- ========================================
+     INTERACTIVE ENGINEERING PROCESS
+     ======================================== -->
+
+<section
+  id="engineering-process"
+  class="section engineering-section fade-in"
+>
+
+  <div class="section-heading">
+
+    <span class="section-eyebrow">
+      HOW I ENGINEER SOLUTIONS
+    </span>
+
+    <h2>Every Solution Starts With a Problem.</h2>
+
+    <p>
+      My approach to software engineering and systems
+      analysis connects business requirements,
+      technical decisions, and practical outcomes.
+    </p>
+
+  </div>
+
+  <div class="domino-panel" id="engineering-domino">
+
+    <div class="domino-header">
+
+      <span class="domino-indicator"></span>
+
+      SOFTWARE ENGINEERING LIFECYCLE
+
+    </div>
+
+    <div class="domino-track" id="domino-track">
+
+      <!-- STAGE 01 -->
+
+      <button
+        type="button"
+        class="domino-step active"
+        style="--step: 0"
+        aria-pressed="true"
+        data-stage="01"
+        data-title="Problem Identification"
+        data-description="Understand the business challenge, identify operational inefficiencies, and establish what the proposed technology solution needs to accomplish."
+        data-tools="Business Requirements · Problem-Solving · Stakeholder Needs"
+        disabled
+      >
+
+        <span class="domino-stage">
+
+          <span class="domino-tile">
+            <span class="domino-symbol">?</span>
+            <span class="domino-number">01</span>
+          </span>
+
+        </span>
+
+        <span class="domino-label">
+          Problem Identification
+        </span>
+
+      </button>
+
+      <!-- STAGE 02 -->
+
+      <button
+        type="button"
+        class="domino-step"
+        style="--step: 1"
+        aria-pressed="false"
+        data-stage="02"
+        data-title="Systems Analysis"
+        data-description="Analyze business requirements, existing workflows, enterprise applications, database structures, and opportunities for system integration and operational improvement."
+        data-tools="Sage 300 · SQL · Power BI · Process Analysis"
+        disabled
+      >
+
+        <span class="domino-stage">
+
+          <span class="domino-tile">
+            <span class="domino-symbol">&#8981;</span>
+            <span class="domino-number">02</span>
+          </span>
+
+        </span>
+
+        <span class="domino-label">
+          Systems Analysis
+        </span>
+
+      </button>
+
+      <!-- STAGE 03 -->
+
+      <button
+        type="button"
+        class="domino-step"
+        style="--step: 2"
+        aria-pressed="false"
+        data-stage="03"
+        data-title="Architecture &amp; Design"
+        data-description="Design the application architecture, database relationships, API integrations, security controls, and communication between frontend and backend systems."
+        data-tools="System Design · PostgreSQL · REST APIs · Modular Architecture"
+        disabled
+      >
+
+        <span class="domino-stage">
+
+          <span class="domino-tile">
+            <span class="domino-symbol">&#9671;</span>
+            <span class="domino-number">03</span>
+          </span>
+
+        </span>
+
+        <span class="domino-label">
+          Architecture &amp; Design
+        </span>
+
+      </button>
+
+      <!-- STAGE 04 -->
+
+      <button
+        type="button"
+        class="domino-step"
+        style="--step: 3"
+        aria-pressed="false"
+        data-stage="04"
+        data-title="Software Development"
+        data-description="Develop responsive interfaces, backend services, database-driven applications, and reusable software components using appropriate programming languages and frameworks."
+        data-tools="TypeScript · JavaScript · React · Next.js · Node.js · Python"
+        disabled
+      >
+
+        <span class="domino-stage">
+
+          <span class="domino-tile">
+            <span class="domino-symbol">&lt;/&gt;</span>
+            <span class="domino-number">04</span>
+          </span>
+
+        </span>
+
+        <span class="domino-label">
+          Software Development
+        </span>
+
+      </button>
+
+      <!-- STAGE 05 -->
+
+      <button
+        type="button"
+        class="domino-step"
+        style="--step: 4"
+        aria-pressed="false"
+        data-stage="05"
+        data-title="Testing &amp; Deployment"
+        data-description="Validate application functionality, troubleshoot defects, test API endpoints and security controls, and deploy applications through controlled development workflows."
+        data-tools="Git · GitHub · Postman · cURL · Vercel · GCP"
+        disabled
+      >
+
+        <span class="domino-stage">
+
+          <span class="domino-tile">
+            <span class="domino-symbol">&#10003;</span>
+            <span class="domino-number">05</span>
+          </span>
+
+        </span>
+
+        <span class="domino-label">
+          Testing &amp; Deployment
+        </span>
+
+      </button>
+
+      <!-- STAGE 06 -->
+
+      <button
+        type="button"
+        class="domino-step"
+        style="--step: 5"
+        aria-pressed="false"
+        data-stage="06"
+        data-title="Business Impact"
+        data-description="Evaluate application outcomes, collect feedback, identify opportunities for improvement, and continuously refine technology solutions based on changing business requirements."
+        data-tools="Business Intelligence · Analytics · Continuous Improvement"
+        disabled
+      >
+
+        <span class="domino-stage">
+
+          <span class="domino-tile">
+            <span class="domino-symbol">&#8599;</span>
+            <span class="domino-number">06</span>
+          </span>
+
+        </span>
+
+        <span class="domino-label">
+          Business Impact
+        </span>
+
+      </button>
+
+    </div>
+
+    <!-- INTERACTIVE STAGE INFORMATION -->
+
+    <div
+      class="domino-details"
+      aria-live="polite"
+      aria-atomic="true"
+    >
+
+      <span
+        class="domino-step-indicator"
+        id="domino-stage-number"
+      >
+        STAGE 01 / 06
+      </span>
+
+      <h3 id="domino-stage-title">
+        Problem Identification
+      </h3>
+
+      <p id="domino-stage-description">
+        Understand the business challenge, identify
+        operational inefficiencies, and establish
+        what the proposed technology solution
+        needs to accomplish.
+      </p>
+
+      <div class="domino-tools">
+
+        <span>TECHNOLOGIES &amp; METHODS</span>
+
+        <p id="domino-stage-tools">
+          Business Requirements · Problem-Solving ·
+          Stakeholder Needs
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- ANIMATION CONTROLS -->
+
+    <div class="domino-actions">
+
+      <button
+        type="button"
+        class="domino-replay"
+        id="domino-replay"
+        hidden
+      >
+        <span aria-hidden="true">&#8635;</span>
+
+        Trigger Domino Effect
+
+      </button>
+
+    </div>
+
+    <p class="domino-footer">
+      ANALYZE · DESIGN · DEVELOP · DEPLOY · DELIVER
+    </p>
+
+  </div>
+
+</section>
+
+<!-- ========================================
+     FEATURED ENGINEERING PROJECTS
+     ======================================== -->
+
+<section id="projects" class="section projects-section fade-in">
+
+  <div class="section-heading">
+    <span class="section-eyebrow">
+      SELECTED ENGINEERING PROJECTS
+    </span>
+
+    <h2>From Requirements to Real-World Solutions.</h2>
+
+    <p>
+      Explore the software applications, enterprise systems,
+      technical integrations, and engineering decisions
+      behind my work.
+    </p>
+  </div>
+
+  <!-- PROJECT FILTERS -->
+
+  <div
+    class="project-filters"
+    role="group"
+    aria-label="Filter projects"
+    hidden
+  >
+    <button class="filter-btn active"
+      data-filter="all" aria-pressed="true" type="button">
+      All Projects
+    </button>
+
+    <button class="filter-btn"
+      data-filter="fullstack" aria-pressed="false" type="button">
+      Full Stack
+    </button>
+
+    <button class="filter-btn"
+      data-filter="systems" aria-pressed="false" type="button">
+      Systems
+    </button>
+
+    <button class="filter-btn"
+      data-filter="security" aria-pressed="false" type="button">
+      Security
+    </button>
+
+    <button class="filter-btn"
+      data-filter="cloud" aria-pressed="false" type="button">
+      Cloud
+    </button>
+
+    <button class="filter-btn"
+      data-filter="automation" aria-pressed="false" type="button">
+      Automation
+    </button>
+
+    <button class="filter-btn"
+      data-filter="api" aria-pressed="false" type="button">
+      API Integration
+    </button>
+  </div>
+
+  <p id="project-count" class="project-count" aria-live="polite">
+    Showing 7 projects
+  </p>
+
+  <div class="projects-grid">
+
+    <!-- PROJECT 01: UPDOWN LIGHTING -->
+
+    <article
+      class="engineering-project"
+      data-category="fullstack systems api automation"
+    >
+
+      <div class="project-topline">
+        <span>01 / CLIENT PROJECT</span>
+        <span class="project-status live">Live</span>
+      </div>
+
+      <div class="project-visual">
+        <span class="architecture-label">
+          SYSTEM ARCHITECTURE
+        </span>
+
+        <div class="architecture-flow">
+          <span class="architecture-node">Website</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">REST API</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Database</span>
+        </div>
+
+        <div class="architecture-caption">
+          PostgreSQL · Dashboard · Email Notifications
         </div>
       </div>
-    </section>
 
-    <!-- CLOUD SECTION -->
-    <section id="cloud" class="section fade-in">
-      <h2>Cloud &amp; Security Experience</h2>
+      <div class="project-content">
 
-      <div class="grid">
-        <div class="card">
-          <h3>Infrastructure Deployment</h3>
-          <p>
-            Deployed applications using virtual machines and configured
-            networking rules, including firewall and access permissions.
-          </p>
+        <h3>Updown Lighting</h3>
+
+        <p class="project-subtitle">
+          Full-Stack Business &amp; Lead Management Platform
+        </p>
+
+        <p class="project-description">
+          Designed, developed, deployed, and upgraded a
+          business website for a professional lighting
+          installation company in Minnesota.
+        </p>
+
+        <div class="project-metrics">
+          <div>
+            <strong>22</strong>
+            <span>Quote requests</span>
+          </div>
+
+          <div>
+            <strong>15</strong>
+            <span>Reviews displayed</span>
+          </div>
         </div>
 
-        <div class="card">
-          <h3>Load Balancing</h3>
-          <p>
-            Configured load balancer to distribute traffic and improve system
-            availability.
-          </p>
+        <p class="metric-note">
+          Reported results as of November 2026.
+        </p>
+
+        <div class="technology-tags">
+          <span>JavaScript</span>
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>Node.js</span>
+          <span>Express.js</span>
+          <span>PostgreSQL</span>
+          <span>Supabase</span>
+          <span>REST API</span>
+          <span>Resend</span>
+          <span>Google Places API</span>
+          <span>Vercel</span>
+          <span>GitHub</span>
         </div>
 
-        <div class="card">
-          <h3>System Security</h3>
-          <p>
-            Implemented security practices including port control, secure
-            access, and monitoring.
-          </p>
+        <details class="project-case-study">
+
+          <summary>Explore Engineering Case Study</summary>
+
+          <div class="case-study-content">
+
+            <h4>Business Problem</h4>
+
+            <p>
+              Customer inquiries were managed through
+              spreadsheets, limiting centralized data
+              management and operational visibility.
+            </p>
+
+            <h4>Technical Solution</h4>
+
+            <ul>
+              <li>
+                Migrated customer lead storage from
+                spreadsheets to PostgreSQL using Supabase.
+              </li>
+
+              <li>
+                Developed administrative dashboards
+                for managing quotes and customer messages.
+              </li>
+
+              <li>
+                Implemented quote status management.
+              </li>
+
+              <li>
+                Created gallery management functionality
+                for image and video uploads.
+              </li>
+
+              <li>
+                Integrated Google Places API for customer reviews.
+              </li>
+
+              <li>
+                Integrated Resend for automated email notifications.
+              </li>
+
+              <li>
+                Implemented XML sitemaps, robots.txt,
+                and search engine optimization improvements.
+              </li>
+            </ul>
+
+            <h4>Business Impact</h4>
+
+            <p>
+              Centralized customer information, simplified
+              inquiry management, and enabled online lead
+              generation through a database-driven platform.
+            </p>
+
+          </div>
+
+        </details>
+
+        <div class="project-actions">
+          <a
+            href="https://updownlighting.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn outline"
+          >
+            Visit Live Website &#8599;
+          </a>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- PROJECT 02: JAMROK HOLDINGS -->
+
+    <article
+      class="engineering-project"
+      data-category="fullstack systems api cloud"
+    >
+
+      <div class="project-topline">
+        <span>02 / CLIENT PROJECT</span>
+        <span class="project-status live">Live</span>
+      </div>
+
+      <div class="project-visual">
+        <span class="architecture-label">
+          SYSTEM ARCHITECTURE
+        </span>
+
+        <div class="architecture-flow">
+          <span class="architecture-node">Next.js</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Auth</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">CRM</span>
+        </div>
+
+        <div class="architecture-caption">
+          Supabase · PostgreSQL · Session Management
         </div>
       </div>
-    </section>
 
-    <!-- PROJECTS -->
-    <section id="projects" class="section fade-in">
-      <h2>Projects</h2>
+      <div class="project-content">
 
-      <div class="grid">
-        <div class="card project">
-          <h3>Cloud Web Deployment Demo</h3>
-          <p>
-            Designed and deployed a full-stack web application on cloud
-            infrastructure For ASP Global Technologies.
-          </p>
-          <ul>
-            <li>Configured VM instance &amp; networking</li>
-            <li>Implemented firewall rules (HTTP/HTTPS)</li>
-            <li>Optimized performance &amp; uptime</li>
-          </ul>
-          <span>Tech: Google Cloud, HTML, CSS, JavaScript</span>
+        <h3>JamRok Holdings</h3>
+
+        <p class="project-subtitle">
+          Corporate Digital Platform &amp; CRM Portal
+        </p>
+
+        <p class="project-description">
+          Developed a corporate website with business inquiry
+          management and an authenticated CRM portal for a
+          diversified holding company.
+        </p>
+
+        <div class="project-highlight">
+          Production Authentication &amp; CRM Integration
         </div>
 
-        <div class="card project">
-          <h3>Collaborative Application (CookGenie)</h3>
-          <p>
-            Built a team-based application with backend logic and user
-            interaction.
-          </p>
-          <ul>
-            <li>Developed backend functionality</li>
-            <li>Collaborated using Git workflows</li>
-            <li>Debugged and tested features</li>
-          </ul>
-          <span>Tech: Python, JavaScript</span>
+        <div class="technology-tags">
+          <span>React</span>
+          <span>Next.js</span>
+          <span>TypeScript</span>
+          <span>JavaScript</span>
+          <span>Tailwind CSS</span>
+          <span>Supabase</span>
+          <span>PostgreSQL</span>
+          <span>REST API</span>
+          <span>Vercel</span>
+          <span>GitHub</span>
         </div>
 
-        <div class="card project">
-          <h3>UI Optimization Project</h3>
-          <p>Enhanced application performance and user experience.</p>
-          <ul>
-            <li>Improved UI responsiveness</li>
-            <li>Reduced load times</li>
-            <li>Fixed bugs and usability issues</li>
-          </ul>
-          <span>Tech: HTML, CSS, JavaScript</span>
+        <details class="project-case-study">
+
+          <summary>Explore Engineering Case Study</summary>
+
+          <div class="case-study-content">
+
+            <h4>Business Problem</h4>
+
+            <p>
+              Establish a corporate digital presence with
+              centralized customer inquiry management.
+            </p>
+
+            <h4>Technical Solution</h4>
+
+            <ul>
+              <li>
+                Developed responsive corporate interfaces
+                and reusable application components.
+              </li>
+
+              <li>
+                Implemented structured application routing.
+              </li>
+
+              <li>
+                Integrated Supabase authentication and
+                PostgreSQL database services.
+              </li>
+
+              <li>
+                Developed a CRM portal for business inquiries.
+              </li>
+
+              <li>
+                Resolved production authentication issues
+                involving SSR and session cookies.
+              </li>
+
+              <li>
+                Configured DNS, custom domains,
+                and production deployment.
+              </li>
+            </ul>
+
+            <h4>Engineering Challenge</h4>
+
+            <p>
+              Diagnosed and resolved authentication issues
+              between server-side rendering, session
+              management, and the production environment.
+            </p>
+
+          </div>
+
+        </details>
+
+        <div class="project-actions">
+          <a
+            href="https://jamrokholdings.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn outline"
+          >
+            Visit Live Website &#8599;
+          </a>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- PROJECT 03: NEWERA TECHNOLOGIES -->
+
+    <article
+      class="engineering-project"
+      data-category="fullstack systems security api automation"
+    >
+
+      <div class="project-topline">
+        <span>03 / BUSINESS PLATFORM</span>
+        <span class="project-status developing">
+          In Development
+        </span>
+      </div>
+
+      <div class="project-visual">
+        <span class="architecture-label">
+          APPLICATION SECURITY ARCHITECTURE
+        </span>
+
+        <div class="architecture-flow">
+          <span class="architecture-node">Client</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Security</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">API</span>
+        </div>
+
+        <div class="architecture-caption">
+          Redis · Zod · PostgreSQL · Resend
         </div>
       </div>
-    </section>
+
+      <div class="project-content">
+
+        <h3>NewERA Technologies</h3>
+
+        <p class="project-subtitle">
+          Secure Business Technology &amp; Lead Management Platform
+        </p>
+
+        <p class="project-description">
+          Developing a modular full-stack platform for
+          technology services, business inquiries,
+          and secure customer lead management.
+        </p>
+
+        <div class="project-highlight">
+          Layered Application Security &amp; Modular Architecture
+        </div>
+
+        <div class="technology-tags">
+          <span>Next.js App Router</span>
+          <span>TypeScript</span>
+          <span>React</span>
+          <span>Tailwind CSS</span>
+          <span>PostgreSQL</span>
+          <span>Supabase</span>
+          <span>Upstash Redis</span>
+          <span>Zod</span>
+          <span>Node.js Crypto</span>
+          <span>REST API</span>
+          <span>Resend</span>
+          <span>Vercel</span>
+          <span>GitHub</span>
+        </div>
+
+        <details class="project-case-study">
+
+          <summary>Explore Engineering Case Study</summary>
+
+          <div class="case-study-content">
+
+            <h4>Implemented Features</h4>
+
+            <ul>
+              <li>
+                Modular application structure and
+                reusable interface components.
+              </li>
+
+              <li>
+                Dynamic service and project pages.
+              </li>
+
+              <li>
+                Contact and quote request API endpoints.
+              </li>
+
+              <li>
+                Database integration for customer inquiries.
+              </li>
+
+              <li>
+                Redis-based rate limiting.
+              </li>
+
+              <li>
+                HMAC-SHA256 IP address pseudonymization.
+              </li>
+
+              <li>
+                Zod schema validation.
+              </li>
+
+              <li>
+                40,000-byte request-size protection.
+              </li>
+
+              <li>
+                JSON content-type enforcement.
+              </li>
+
+              <li>
+                Automated email notification integration.
+              </li>
+
+              <li>
+                Dependency vulnerability auditing
+                and API endpoint testing.
+              </li>
+            </ul>
+
+            <h4>Engineering Principles</h4>
+
+            <p>
+              Separation of concerns, modular programming,
+              secure credential management, server-side
+              validation, and reusable application logic.
+            </p>
+
+            <h4>Planned Enhancements</h4>
+
+            <ul>
+              <li>Cloudflare Turnstile bot protection.</li>
+              <li>AI-powered lead qualification.</li>
+              <li>Automated proposal generation.</li>
+              <li>Workflow orchestration.</li>
+            </ul>
+
+          </div>
+
+        </details>
+
+      </div>
+    </article>
+
+    <!-- PROJECT 04: AI WORKFLOW -->
+
+    <article
+      class="engineering-project"
+      data-category="automation systems api"
+    >
+
+      <div class="project-topline">
+        <span>04 / SYSTEM DESIGN</span>
+        <span class="project-status planned">Planned</span>
+      </div>
+
+      <div class="project-visual">
+        <span class="architecture-label">
+          PROPOSED AI WORKFLOW
+        </span>
+
+        <div class="architecture-flow">
+          <span class="architecture-node">Lead</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">AI Review</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Proposal</span>
+        </div>
+
+        <div class="architecture-caption">
+          Lead Qualification · Human Approval · Email
+        </div>
+      </div>
+
+      <div class="project-content">
+
+        <h3>AI Lead Management System</h3>
+
+        <p class="project-subtitle">
+          Intelligent Business Workflow Automation
+        </p>
+
+        <p class="project-description">
+          Designing an AI-powered workflow that connects
+          customer inquiries, lead qualification,
+          proposal drafting, and business communication.
+        </p>
+
+        <div class="project-highlight">
+          Proposed Human-in-the-Loop Automation
+        </div>
+
+        <p class="metric-note">
+          Planned technology stack
+        </p>
+
+        <div class="technology-tags">
+          <span>n8n</span>
+          <span>OpenAI API</span>
+          <span>Python</span>
+          <span>TypeScript</span>
+          <span>Next.js</span>
+          <span>PostgreSQL</span>
+          <span>Supabase</span>
+          <span>REST API</span>
+          <span>Resend</span>
+        </div>
+
+        <details class="project-case-study">
+
+          <summary>Explore Proposed System Design</summary>
+
+          <div class="case-study-content">
+
+            <h4>Business Problem</h4>
+
+            <p>
+              Manual lead qualification and proposal
+              preparation can consume valuable business time.
+            </p>
+
+            <h4>Proposed Workflow</h4>
+
+            <ol>
+              <li>Capture customer inquiry.</li>
+              <li>Validate and store customer information.</li>
+              <li>Analyze requirements using an LLM.</li>
+              <li>Classify and score the lead.</li>
+              <li>Generate a draft business proposal.</li>
+              <li>Request human review and approval.</li>
+              <li>Deliver approved communications.</li>
+              <li>Record workflow activity in the CRM.</li>
+            </ol>
+
+            <h4>Expected Benefits</h4>
+
+            <p>
+              Reduce repetitive administrative work,
+              improve lead processing consistency,
+              and support faster customer responses.
+            </p>
+
+            <p class="metric-note">
+              These benefits are design objectives,
+              not measured production results.
+            </p>
+
+          </div>
+
+        </details>
+
+      </div>
+    </article>
+
+    <!-- PROJECT 05: CLOUD DEPLOYMENT -->
+
+    <article
+      class="engineering-project"
+      data-category="cloud security systems"
+    >
+
+      <div class="project-topline">
+        <span>05 / INFRASTRUCTURE</span>
+        <span class="project-status completed">Completed</span>
+      </div>
+
+      <div class="project-visual">
+
+        <span class="architecture-label">
+          CLOUD INFRASTRUCTURE
+        </span>
+
+        <div class="architecture-flow">
+          <span class="architecture-node">Client</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Firewall</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Cloud VM</span>
+        </div>
+
+        <div class="architecture-caption">
+          Networking · Access Control · Deployment
+        </div>
+      </div>
+
+      <div class="project-content">
+
+        <h3>Cloud Application Deployment</h3>
+
+        <p class="project-subtitle">
+          ASP Global Technologies
+        </p>
+
+        <p class="project-description">
+          Designed and deployed a demonstration web
+          application using cloud infrastructure.
+        </p>
+
+        <div class="technology-tags">
+          <span>Google Cloud Platform</span>
+          <span>Linux</span>
+          <span>Virtual Machines</span>
+          <span>Networking</span>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+
+        <details class="project-case-study">
+
+          <summary>Explore Engineering Case Study</summary>
+
+          <div class="case-study-content">
+
+            <h4>Technical Implementation</h4>
+
+            <ul>
+              <li>Configured virtual machine instances.</li>
+              <li>Implemented HTTP/HTTPS firewall rules.</li>
+              <li>Configured networking and access permissions.</li>
+              <li>Supported application deployment.</li>
+              <li>Troubleshot infrastructure configurations.</li>
+            </ul>
+
+          </div>
+
+        </details>
+
+      </div>
+    </article>
+
+    <!-- PROJECT 06: COOKGENIE -->
+
+    <article
+      class="engineering-project"
+      data-category="software"
+    >
+
+      <div class="project-topline">
+        <span>06 / COLLABORATIVE PROJECT</span>
+        <span class="project-status completed">Completed</span>
+      </div>
+
+      <div class="project-visual">
+
+        <span class="architecture-label">
+          COLLABORATIVE SOFTWARE DEVELOPMENT
+        </span>
+
+        <div class="architecture-flow">
+          <span class="architecture-node">User</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">App</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Logic</span>
+        </div>
+
+        <div class="architecture-caption">
+          Backend Development · Testing · Collaboration
+        </div>
+      </div>
+
+      <div class="project-content">
+
+        <h3>CookGenie</h3>
+
+        <p class="project-subtitle">
+          Collaborative Software Application
+        </p>
+
+        <p class="project-description">
+          Team-based software development involving
+          backend functionality, user interaction,
+          and collaborative engineering.
+        </p>
+
+        <div class="technology-tags">
+          <span>Python</span>
+          <span>JavaScript</span>
+          <span>Git</span>
+          <span>GitHub</span>
+        </div>
+
+        <details class="project-case-study">
+
+          <summary>Explore Engineering Case Study</summary>
+
+          <div class="case-study-content">
+
+            <h4>Technical Contributions</h4>
+
+            <ul>
+              <li>Developed backend application functionality.</li>
+              <li>Collaborated using Git workflows.</li>
+              <li>Participated in debugging and testing.</li>
+              <li>Supported application feature improvements.</li>
+            </ul>
+
+          </div>
+
+        </details>
+
+      </div>
+    </article>
+
+    <!-- PROJECT 07: UI OPTIMIZATION -->
+
+    <article
+      class="engineering-project"
+      data-category="software"
+    >
+
+      <div class="project-topline">
+        <span>07 / FRONTEND ENGINEERING</span>
+        <span class="project-status completed">Completed</span>
+      </div>
+
+      <div class="project-visual">
+
+        <span class="architecture-label">
+          APPLICATION OPTIMIZATION
+        </span>
+
+        <div class="architecture-flow">
+          <span class="architecture-node">Analyze</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Improve</span>
+          <span class="architecture-connector"></span>
+          <span class="architecture-node">Test</span>
+        </div>
+
+        <div class="architecture-caption">
+          Responsiveness · Usability · Performance
+        </div>
+      </div>
+
+      <div class="project-content">
+
+        <h3>UI &amp; Performance Optimization</h3>
+
+        <p class="project-subtitle">
+          Frontend Application Improvement
+        </p>
+
+        <p class="project-description">
+          Improved application responsiveness,
+          usability, and frontend performance.
+        </p>
+
+        <div class="technology-tags">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+        </div>
+
+        <details class="project-case-study">
+
+          <summary>Explore Engineering Case Study</summary>
+
+          <div class="case-study-content">
+
+            <h4>Technical Contributions</h4>
+
+            <ul>
+              <li>Enhanced responsive application layouts.</li>
+              <li>Resolved frontend bugs.</li>
+              <li>Improved application loading performance.</li>
+              <li>Addressed user interface usability issues.</li>
+            </ul>
+
+          </div>
+
+        </details>
+
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ========================================
+     PROFESSIONAL EXPERIENCE
+     ======================================== -->
+
+<section
+  id="experience"
+  class="section experience-section fade-in"
+>
+
+  <div class="section-heading">
+
+    <span class="section-eyebrow">
+      THE JOURNEY BEHIND MY WORK
+    </span>
+
+    <h2>
+      From Technical Foundations to
+      Software Engineering.
+    </h2>
+
+    <p>
+      My professional experience, academic background,
+      and practical software development journey
+      reflect a commitment to continuous learning
+      and solving real-world business problems.
+    </p>
+
+  </div>
+
+  <div class="career-timeline">
+
+    <!-- CURRENT PROFESSIONAL ROLE -->
+
+    <article class="timeline-item">
+
+      <div class="timeline-marker current"></div>
+
+      <div class="timeline-card">
+
+        <div class="timeline-topline">
+          <span class="timeline-date">
+            CURRENT POSITION
+          </span>
+
+          <span class="timeline-status">
+            Active Role
+          </span>
+        </div>
+
+        <h3>Systems Analyst</h3>
+
+        <p class="timeline-company">
+          ASP Global Technologies
+        </p>
+
+        <p class="timeline-location">
+          United States
+        </p>
+
+        <p>
+          Working within an enterprise technology
+          environment focused on business systems,
+          software solutions, IT infrastructure,
+          and digital transformation.
+        </p>
+
+        <h4>Technical Responsibilities &amp; Areas of Focus</h4>
+
+        <ul>
+          <li>
+            Enterprise application support and
+            systems troubleshooting.
+          </li>
+
+          <li>
+            Business process analysis and
+            identification of technical improvements.
+          </li>
+
+          <li>
+            ERP systems, SQL databases, and
+            business reporting technologies.
+          </li>
+
+          <li>
+            Application deployment, cloud
+            infrastructure, and system integration.
+          </li>
+
+          <li>
+            Exploring automation opportunities
+            to improve operational efficiency.
+          </li>
+        </ul>
+
+        <div class="technology-tags">
+          <span>Sage 300</span>
+          <span>SQL</span>
+          <span>Power BI</span>
+          <span>GCP</span>
+          <span>Enterprise Systems</span>
+          <span>Networking</span>
+          <span>Systems Integration</span>
+        </div>
+
+      </div>
+
+    </article>
+
+    <!-- SOFTWARE DEVELOPMENT EXPERIENCE -->
+
+    <article class="timeline-item">
+
+      <div class="timeline-marker"></div>
+
+      <div class="timeline-card">
+
+        <span class="timeline-date">
+          PROJECT-BASED EXPERIENCE
+        </span>
+
+        <h3>Full-Stack Software Development</h3>
+
+        <p class="timeline-company">
+          Independent Software Projects
+        </p>
+
+        <p>
+          Designing and developing software
+          applications that address practical
+          business requirements.
+        </p>
+
+        <h4>Selected Engineering Contributions</h4>
+
+        <ul>
+          <li>
+            Developed and deployed business websites
+            for Updown Lighting and JamRok Holdings.
+          </li>
+
+          <li>
+            Built database-driven customer lead
+            management systems and administrative
+            dashboards.
+          </li>
+
+          <li>
+            Integrated PostgreSQL, Supabase
+            authentication, and REST APIs.
+          </li>
+
+          <li>
+            Implemented automated email notifications
+            and third-party API integrations.
+          </li>
+
+          <li>
+            Developing NewERA Technologies with
+            modular application architecture and
+            layered security controls.
+          </li>
+
+          <li>
+            Designing AI-powered lead qualification
+            and proposal automation workflows.
+          </li>
+        </ul>
+
+        <div class="technology-tags">
+          <span>TypeScript</span>
+          <span>JavaScript</span>
+          <span>React</span>
+          <span>Next.js</span>
+          <span>Node.js</span>
+          <span>PostgreSQL</span>
+          <span>Supabase</span>
+          <span>Redis</span>
+          <span>Zod</span>
+          <span>Resend</span>
+          <span>Vercel</span>
+        </div>
+
+        <a
+          href="#projects"
+          class="timeline-link"
+        >
+          Explore Engineering Projects &#8599;
+        </a>
+
+      </div>
+
+    </article>
+
+    <!-- EDUCATION -->
+
+    <article class="timeline-item" id="education">
+
+      <div class="timeline-marker"></div>
+
+      <div class="timeline-card">
+
+        <span class="timeline-date">
+          GRADUATE EDUCATION
+        </span>
+
+        <h3>
+          Master of Science in Computer Science
+        </h3>
+
+        <p class="timeline-company">
+          Florida Atlantic University
+        </p>
+
+        <p class="timeline-location">
+          Florida, United States
+        </p>
+
+        <p>
+          Graduate-level computer science education
+          supporting my technical foundation in
+          programming, software development,
+          data management, cloud technologies,
+          and cybersecurity.
+        </p>
+
+        <div class="technology-tags">
+          <span>Computer Science</span>
+          <span>Software Development</span>
+          <span>Programming</span>
+          <span>Cloud Computing</span>
+          <span>Cybersecurity</span>
+        </div>
+
+      </div>
+
+    </article>
+
+    <!-- PREVIOUS TECHNICAL EXPERIENCE -->
+
+    <article class="timeline-item">
+
+      <div class="timeline-marker"></div>
+
+      <div class="timeline-card">
+
+        <span class="timeline-date">
+          SEPTEMBER 2021 — JANUARY 2023
+        </span>
+
+        <h3>Lab Technician</h3>
+
+        <p class="timeline-company">
+          University of the West Indies
+        </p>
+
+        <p class="timeline-location">
+          Kingston, Jamaica
+        </p>
+
+        <p>
+          Provided technical support within an
+          academic computer laboratory environment.
+        </p>
+
+        <ul>
+          <li>
+            Maintained more than 25 laboratory
+            computers supporting over 100 students.
+          </li>
+
+          <li>
+            Troubleshot hardware, software,
+            and network-related issues.
+          </li>
+
+          <li>
+            Assisted students with programming
+            environment configuration and debugging.
+          </li>
+
+          <li>
+            Supported software installations,
+            system updates, and network configurations.
+          </li>
+        </ul>
+
+        <div class="technology-tags">
+          <span>Python</span>
+          <span>Java</span>
+          <span>Networking</span>
+          <span>IT Support</span>
+          <span>Technical Troubleshooting</span>
+        </div>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+<!-- ========================================
+     INTERACTIVE DEVELOPER TERMINAL
+     ======================================== -->
+
+<section
+  id="terminal"
+  class="section terminal-section fade-in"
+>
+
+  <div class="section-heading">
+
+    <span class="section-eyebrow">
+      THE DEVELOPER PLAYGROUND
+    </span>
+
+    <h2>Explore My Portfolio Through Code.</h2>
+
+    <p>
+      An interactive command-line experience
+      built with native JavaScript. Discover my
+      skills, projects, professional experience,
+      and technical background.
+    </p>
+
+  </div>
+
+  <div class="developer-terminal">
+
+    <!-- TERMINAL HEADER -->
+
+    <div class="terminal-header">
+
+      <div class="terminal-window-controls"
+        aria-hidden="true">
+
+        <span class="terminal-dot red"></span>
+        <span class="terminal-dot yellow"></span>
+        <span class="terminal-dot green"></span>
+
+      </div>
+
+      <span class="terminal-window-title">
+        kimani@portfolio — terminal
+      </span>
+
+      <span class="terminal-version">
+        v1.0
+      </span>
+
+    </div>
+
+    <!-- TERMINAL OUTPUT -->
+
+    <div
+      class="terminal-output"
+      id="terminal-output"
+      role="log"
+      aria-label="Terminal output"
+      aria-live="polite"
+      tabindex="0"
+    >
+      <div class="terminal-welcome">
+        Welcome to Kimani Andrew Munn's developer terminal.
+      </div>
+
+      <div class="terminal-line">
+        Systems Analyst | Aspiring Software Engineer
+      </div>
+
+      <div class="terminal-muted">
+        Type "help" to view available commands.
+      </div>
+    </div>
+
+    <!-- COMMAND INPUT -->
+
+    <form
+      class="terminal-form"
+      id="terminal-form"
+      hidden
+    >
+
+      <label
+        for="terminal-input"
+        class="terminal-prompt"
+      >
+        kimani@portfolio:~$
+      </label>
+
+      <input
+        type="text"
+        id="terminal-input"
+        aria-label="Terminal command"
+        placeholder="Enter a command..."
+        autocomplete="off"
+        autocapitalize="off"
+        spellcheck="false"
+        maxlength="120"
+      />
+
+      <button
+        type="submit"
+        class="terminal-run"
+      >
+        Run
+      </button>
+
+    </form>
+
+    <!-- QUICK COMMANDS -->
+
+    <div
+      class="terminal-quick-commands"
+      id="terminal-quick-commands"
+      hidden
+    >
+
+      <span class="terminal-command-label">
+        QUICK COMMANDS
+      </span>
+
+      <div class="terminal-command-buttons">
+
+        <button type="button" data-command="help">
+          help
+        </button>
+
+        <button type="button" data-command="whoami">
+          whoami
+        </button>
+
+        <button type="button" data-command="about">
+          about
+        </button>
+
+        <button type="button" data-command="skills">
+          skills
+        </button>
+
+        <button type="button" data-command="projects">
+          projects
+        </button>
+
+        <button type="button" data-command="experience">
+          experience
+        </button>
+
+        <button type="button" data-command="education">
+          education
+        </button>
+
+        <button type="button" data-command="stack">
+          stack
+        </button>
+
+        <button type="button" data-command="contact">
+          contact
+        </button>
+
+        <button type="button" data-command="clear">
+          clear
+        </button>
+
+      </div>
+
+    </div>
+
+    <div class="terminal-footer">
+
+      <span>JavaScript Portfolio CLI</span>
+
+      <span>Simulated Environment</span>
+
+    </div>
+
+  </div>
+
+  <noscript>
+    <p>
+      JavaScript is required for the interactive
+      terminal. All professional information
+      remains available throughout the portfolio.
+    </p>
+  </noscript>
+
+  <p class="terminal-disclaimer">
+    This terminal is a browser-based simulation.
+    It does not execute operating system commands
+    or access server resources.
+  </p>
+
+</section>
 
     <!-- CONTACT -->
     <section id="contact" class="section fade-in">
@@ -241,6 +2745,17 @@
       <p>© 2026 Kimani Munn</p>
     </footer>
 
-    <script src="script.js"></script>
+<script src="script.js"></script>
+
+<script type="module" src="js/network.js"></script>
+<script type="module" src="js/navigation.js"></script>
+<script type="module" src="js/counters.js"></script>
+<script type="module" src="js/reveal.js"></script>
+<script type="module" src="js/projects.js"></script>
+<script type="module" src="js/domino.js"></script>
+<script type="module" src="js/skills.js"></script>
+<script type="module" src="js/terminal.js"></script>
+<script type="module" src="js/background.js"></script>
+<script type="module" src="js/particles.js"></script>
   </body>
 </html>

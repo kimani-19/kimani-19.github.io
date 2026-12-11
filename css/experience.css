@@ -1,0 +1,239 @@
+
+/* ========================================
+   PROFESSIONAL CAREER TIMELINE
+   ======================================== */
+
+.experience-section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.career-timeline {
+    position: relative;
+    max-width: 900px;
+    margin: 40px auto 0;
+    padding-left: 42px;
+}
+
+/* Connecting timeline */
+
+.career-timeline::before {
+    content: "";
+    position: absolute;
+    left: 12px;
+    top: 20px;
+    bottom: 20px;
+    width: 2px;
+
+    background: linear-gradient(
+        180deg,
+        #67e8f9,
+        #3b82f6,
+        rgba(59, 130, 246, 0.10)
+    );
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 26px;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+/* TIMELINE MARKERS */
+
+.timeline-marker {
+    position: absolute;
+    left: -37px;
+    top: 28px;
+
+    width: 16px;
+    height: 16px;
+
+    border-radius: 50%;
+    background: #142b46;
+    border: 2px solid #60a5fa;
+
+    box-shadow:
+        0 0 15px rgba(59, 130, 246, 0.20);
+}
+
+.timeline-marker.current {
+    background: #67e8f9;
+    border-color: #bfdbfe;
+
+    box-shadow:
+        0 0 18px rgba(103, 232, 249, 0.50);
+
+    animation: timeline-pulse 2.5s infinite;
+}
+
+/* TIMELINE CARDS */
+
+.timeline-card {
+    position: relative;
+    padding: 28px;
+
+    border-radius: 18px;
+    border: 1px solid rgba(96, 165, 250, 0.18);
+
+    background: linear-gradient(
+        145deg,
+        #14263d,
+        #0c1627
+    );
+
+    transition:
+        transform 220ms ease,
+        border-color 220ms ease,
+        box-shadow 220ms ease;
+}
+
+.timeline-card:hover {
+    transform: translateX(5px);
+    border-color: rgba(103, 232, 249, 0.45);
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.timeline-topline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.timeline-date {
+    display: inline-block;
+    color: #93c5fd;
+
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.10em;
+}
+
+.timeline-status {
+    color: #6ee7b7;
+    background: rgba(16, 185, 129, 0.09);
+
+    border: 1px solid rgba(16, 185, 129, 0.25);
+    border-radius: 20px;
+
+    padding: 5px 10px;
+    font-size: 0.70rem;
+}
+
+.timeline-card h3 {
+    color: #f1f5f9;
+    font-size: clamp(1.2rem, 3vw, 1.6rem);
+    letter-spacing: -0.02em;
+    margin: 14px 0 6px;
+}
+
+.timeline-card .timeline-company {
+    color: #93c5fd;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.timeline-card .timeline-location {
+    color: #94a3b8;
+    font-size: 0.76rem;
+    margin-bottom: 18px;
+}
+
+.timeline-card p,
+.timeline-card li {
+    color: #a9b9ce;
+    font-size: 0.88rem;
+    line-height: 1.8;
+}
+
+.timeline-card h4 {
+    color: #dbeafe;
+    font-size: 0.90rem;
+    margin: 22px 0 12px;
+}
+
+.timeline-card ul {
+    padding-left: 20px;
+}
+
+.timeline-card li {
+    margin-bottom: 8px;
+}
+
+.timeline-link {
+    display: inline-block;
+    color: #93c5fd;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.timeline-link:hover {
+    color: #67e8f9;
+}
+
+#education {
+    scroll-margin-top: 110px;
+}
+
+@keyframes timeline-pulse {
+    0%, 100% {
+        box-shadow:
+            0 0 10px rgba(103, 232, 249, 0.30);
+    }
+
+    50% {
+        box-shadow:
+            0 0 24px rgba(103, 232, 249, 0.65);
+    }
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .experience-section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .career-timeline {
+        padding-left: 27px;
+    }
+
+    .career-timeline::before {
+        left: 7px;
+    }
+
+    .timeline-marker {
+        left: -25px;
+        width: 12px;
+        height: 12px;
+    }
+
+    .timeline-card {
+        padding: 19px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .timeline-marker.current {
+        animation: none;
+    }
+
+    .timeline-card {
+        transition: none;
+    }
+
+    .timeline-card:hover {
+        transform: none;
+    }
+}

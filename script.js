@@ -1,18 +1,3 @@
-// FADE-IN ANIMATION
-const elements = document.querySelectorAll(".fade-in");
-
-function revealOnScroll() {
-    elements.forEach(el => {
-        const position = el.getBoundingClientRect().top;
-        if (position < window.innerHeight - 100) {
-            el.classList.add("show");
-        }
-    });
-}
-
-window.addEventListener("scroll", revealOnScroll, { passive: true });
-window.addEventListener("load", revealOnScroll);
-
 // Header welcome popup
 window.addEventListener("load", () => {
     const welcomePop = document.getElementById("welcome-pop");
@@ -196,11 +181,3 @@ document.querySelectorAll("[data-resume-preview]").forEach((trigger) => {
     trigger.addEventListener("focusin", load);
 });
 
-// SMOOTH SCROLL
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener("click", function(e) {
-        e.preventDefault();
-        document.querySelector(this.getAttribute("href"))
-            .scrollIntoView({ behavior: "smooth" });
-    });
-});

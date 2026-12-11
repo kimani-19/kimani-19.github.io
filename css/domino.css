@@ -1,0 +1,486 @@
+
+/* ========================================
+   SOFTWARE ENGINEERING PROCESS
+   ======================================== */
+
+.engineering-section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.domino-panel {
+    position: relative;
+    overflow: hidden;
+
+    padding: 36px;
+    border-radius: 24px;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 25%,
+            rgba(37, 99, 235, 0.15),
+            transparent 70%
+        ),
+        linear-gradient(
+            rgba(96, 165, 250, 0.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(96, 165, 250, 0.035) 1px,
+            transparent 1px
+        ),
+        #0a1323;
+
+    background-size:
+        auto,
+        28px 28px,
+        28px 28px,
+        auto;
+
+    border: 1px solid rgba(96, 165, 250, 0.22);
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* ========================================
+   PANEL HEADER
+   ======================================== */
+
+.domino-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+
+    color: #93c5fd;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-align: center;
+}
+
+.domino-indicator {
+    width: 7px;
+    height: 7px;
+    flex-shrink: 0;
+    border-radius: 50%;
+
+    background: #34d399;
+    box-shadow: 0 0 12px #34d399;
+}
+
+/* ========================================
+   DOMINO TRACK
+   ======================================== */
+
+.domino-track {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+
+    align-items: stretch;
+    gap: 12px;
+
+    margin: 36px 0 30px;
+}
+
+.domino-step {
+    position: relative;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 14px;
+
+    padding: 14px 6px;
+    color: #dbeafe;
+
+    font: inherit;
+    cursor: pointer;
+
+    transition:
+        background 220ms ease,
+        border-color 220ms ease;
+}
+
+.domino-step:hover,
+.domino-step.active {
+    background: rgba(59, 130, 246, 0.06);
+    border-color: rgba(96, 165, 250, 0.35);
+}
+
+.domino-step:focus-visible {
+    outline: 2px solid #67e8f9;
+    outline-offset: 4px;
+}
+
+.domino-step:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+/* ========================================
+   INDIVIDUAL DOMINO STAGES
+   ======================================== */
+
+.domino-stage {
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+    width: 100%;
+    height: 130px;
+
+    perspective: 600px;
+}
+
+/* Domino ground line */
+
+.domino-stage::after {
+    content: "";
+
+    position: absolute;
+    bottom: -4px;
+    left: 8%;
+    width: 84%;
+    height: 1px;
+
+    background: rgba(96, 165, 250, 0.25);
+}
+
+/* ========================================
+   DOMINO TILE
+   ======================================== */
+
+.domino-tile {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: 52px;
+    max-width: 65%;
+    height: 110px;
+
+    background: linear-gradient(
+        135deg,
+        #284b6e,
+        #14263d
+    );
+
+    border: 1px solid #4878a5;
+    border-radius: 7px;
+
+    box-shadow:
+        5px 4px 0 #070e1a,
+        0 10px 25px rgba(0, 0, 0, 0.30);
+
+    transform-origin: bottom right;
+
+    transition:
+        background 220ms ease,
+        border-color 220ms ease;
+}
+
+.domino-step.active .domino-tile {
+    border-color: #67e8f9;
+
+    box-shadow:
+        5px 4px 0 #070e1a,
+        0 0 22px rgba(34, 211, 238, 0.15);
+}
+
+.domino-symbol {
+    color: #dbeafe;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.domino-number {
+    color: #93c5fd;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+.domino-label {
+    display: block;
+
+    margin-top: 20px;
+    min-height: 46px;
+
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+}
+
+/* ========================================
+   DOMINO CHAIN REACTION
+   ======================================== */
+
+.domino-track.is-playing .domino-tile {
+
+    animation:
+        domino-fall
+        1.8s
+        ease-in-out
+        both;
+
+    animation-delay: calc(var(--step) * 240ms);
+}
+
+@keyframes domino-fall {
+
+    0% {
+        transform: rotateZ(0deg);
+    }
+
+    30% {
+        transform: rotateZ(60deg);
+
+        background: #28638d;
+        border-color: #67e8f9;
+    }
+
+    60% {
+        transform: rotateZ(60deg);
+
+        box-shadow:
+            5px 4px 0 #070e1a,
+            0 0 30px rgba(34, 211, 238, 0.25);
+    }
+
+    100% {
+        transform: rotateZ(0deg);
+    }
+}
+
+/* ========================================
+   INTERACTIVE STAGE DETAILS
+   ======================================== */
+
+.domino-details {
+    min-height: 210px;
+
+    padding: 24px;
+
+    background: rgba(17, 33, 55, 0.90);
+    border: 1px solid rgba(96, 165, 250, 0.20);
+    border-radius: 16px;
+}
+
+.domino-step-indicator {
+    color: #60a5fa;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.domino-details h3 {
+    color: #f1f5f9;
+    font-size: 1.3rem;
+    letter-spacing: -0.02em;
+    margin: 12px 0;
+}
+
+.domino-details p {
+    color: #a9b9ce;
+    font-size: 0.92rem;
+    line-height: 1.75;
+    margin: 0 0 18px;
+}
+
+.domino-tools {
+    padding-top: 16px;
+
+    border-top: 1px solid
+        rgba(96, 165, 250, 0.15);
+}
+
+.domino-tools > span {
+    color: #93c5fd;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+}
+
+.domino-tools p {
+    color: #bfdbfe;
+    font-size: 0.82rem;
+    margin: 8px 0 0;
+}
+
+/* ========================================
+   ANIMATION CONTROLS
+   ======================================== */
+
+.domino-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 26px;
+}
+
+.domino-replay {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 12px 22px;
+
+    background: linear-gradient(
+        135deg,
+        #1d4ed8,
+        #1e3a8a
+    );
+
+    border: 1px solid #60a5fa;
+    border-radius: 10px;
+
+    color: #f1f5f9;
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        transform 200ms ease,
+        box-shadow 200ms ease;
+}
+
+.domino-replay[hidden] {
+    display: none;
+}
+
+.domino-replay:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 24px rgba(37, 99, 235, 0.25);
+}
+
+.domino-replay:focus-visible {
+    outline: 2px solid #67e8f9;
+    outline-offset: 4px;
+}
+
+.domino-replay span {
+    font-size: 1.2rem;
+}
+
+.domino-panel .domino-footer {
+    color: #94a3b8;
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-align: center;
+    max-width: none;
+    margin: 24px 0 0;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+@media (max-width: 920px) {
+
+    .domino-panel {
+        padding: 26px;
+    }
+
+    .domino-track {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+
+        gap: 16px;
+    }
+
+    .domino-stage {
+        height: 120px;
+    }
+
+    .domino-tile {
+        height: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .engineering-section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .domino-panel {
+        padding: 18px 12px;
+        border-radius: 18px;
+    }
+
+    .domino-track {
+        gap: 8px;
+    }
+
+    .domino-stage {
+        height: 100px;
+    }
+
+    .domino-tile {
+        width: 36px;
+        height: 76px;
+    }
+
+    .domino-symbol {
+        font-size: 1rem;
+    }
+
+    .domino-label {
+        font-size: 0.65rem;
+    }
+
+    .domino-details {
+        padding: 18px;
+        min-height: 250px;
+    }
+
+    .domino-details h3 {
+        font-size: 1.1rem;
+    }
+}
+
+/* ========================================
+   ACCESSIBILITY
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .domino-track.is-playing .domino-tile {
+        animation: none;
+    }
+
+    .domino-step,
+    .domino-tile,
+    .domino-replay {
+        transition: none;
+    }
+
+    .domino-replay {
+        display: none;
+    }
+
+    .domino-replay:hover {
+        transform: none;
+    }
+}

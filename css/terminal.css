@@ -1,0 +1,315 @@
+
+/* ========================================
+   INTERACTIVE DEVELOPER TERMINAL
+   ======================================== */
+
+.terminal-section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.developer-terminal {
+    max-width: 900px;
+    margin: 0 auto;
+
+    overflow: hidden;
+    background: #080e19;
+
+    border: 1px solid rgba(96, 165, 250, 0.25);
+    border-radius: 16px;
+
+    font-family:
+        "SFMono-Regular",
+        Consolas,
+        Menlo,
+        monospace;
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.35);
+}
+
+/* TERMINAL HEADER */
+
+.terminal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    padding: 16px 20px;
+    background: #162234;
+
+    border-bottom: 1px solid
+        rgba(96, 165, 250, 0.15);
+}
+
+.terminal-window-controls {
+    display: flex;
+    gap: 7px;
+    flex-shrink: 0;
+}
+
+.terminal-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.terminal-dot.red {
+    background: #f87171;
+}
+
+.terminal-dot.yellow {
+    background: #fbbf24;
+}
+
+.terminal-dot.green {
+    background: #34d399;
+}
+
+.terminal-window-title {
+    color: #a9b9ce;
+    font-size: 0.74rem;
+    text-align: center;
+}
+
+.terminal-version {
+    color: #64748b;
+    font-size: 0.65rem;
+}
+
+/* TERMINAL OUTPUT */
+
+.terminal-output {
+    height: 340px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+
+    padding: 24px;
+
+    color: #bfdbfe;
+    font-size: 0.83rem;
+    line-height: 1.85;
+
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.terminal-output:focus-visible {
+    outline: 2px solid #60a5fa;
+    outline-offset: -3px;
+}
+
+.terminal-welcome {
+    color: #67e8f9;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.terminal-line {
+    color: #dbeafe;
+}
+
+.terminal-muted {
+    color: #94a3b8;
+    margin-bottom: 12px;
+}
+
+.terminal-command-entry {
+    color: #6ee7b7;
+    margin-top: 16px;
+}
+
+.terminal-response {
+    color: #bfdbfe;
+    margin-bottom: 12px;
+}
+
+.terminal-error {
+    color: #fca5a5;
+}
+
+/* COMMAND INPUT */
+
+.terminal-form {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    padding: 18px 24px;
+
+    border-top: 1px solid
+        rgba(96, 165, 250, 0.12);
+
+    background: rgba(15, 23, 42, 0.60);
+}
+
+.terminal-prompt {
+    color: #6ee7b7;
+    font-size: 0.80rem;
+    font-weight: 600;
+}
+
+#terminal-input {
+    flex: 1;
+    min-width: 100px;
+
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid #30435c;
+
+    color: #e0f2fe;
+    font: inherit;
+    font-size: 0.83rem;
+
+    padding: 8px 4px;
+    outline: none;
+}
+
+#terminal-input:focus {
+    border-color: #67e8f9;
+}
+
+#terminal-input::placeholder {
+    color: #64748b;
+}
+
+.terminal-run {
+    padding: 8px 15px;
+    background: #193b60;
+
+    border: 1px solid #365c85;
+    border-radius: 7px;
+
+    color: #dbeafe;
+    font: inherit;
+    font-size: 0.75rem;
+    cursor: pointer;
+}
+
+/* QUICK COMMAND BUTTONS */
+
+.terminal-quick-commands {
+    padding: 20px 24px;
+
+    border-top: 1px solid
+        rgba(96, 165, 250, 0.12);
+}
+
+.terminal-form[hidden],
+.terminal-quick-commands[hidden] {
+    display: none;
+}
+
+.terminal-command-label {
+    display: block;
+    color: #94a3b8;
+    font-size: 0.65rem;
+    letter-spacing: 0.10em;
+    margin-bottom: 12px;
+}
+
+.terminal-command-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.terminal-command-buttons button {
+    background: #14263d;
+    color: #93c5fd;
+
+    border: 1px solid #304b69;
+    border-radius: 6px;
+
+    padding: 7px 10px;
+
+    font: inherit;
+    font-size: 0.72rem;
+    cursor: pointer;
+}
+
+.terminal-command-buttons button:hover,
+.terminal-run:hover {
+    color: #e0f2fe;
+    border-color: #67e8f9;
+    background: #1c3957;
+}
+
+.terminal-command-buttons button:focus-visible,
+.terminal-run:focus-visible {
+    outline: 2px solid #67e8f9;
+    outline-offset: 3px;
+}
+
+/* TERMINAL FOOTER */
+
+.terminal-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    padding: 13px 24px;
+    background: #101b2d;
+
+    color: #94a3b8;
+    font-size: 0.65rem;
+}
+
+.terminal-section .terminal-disclaimer {
+    max-width: 900px;
+    margin: 20px auto 0;
+
+    color: #94a3b8;
+    font-size: 0.75rem;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .terminal-section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .terminal-header {
+        padding: 13px;
+    }
+
+    .terminal-window-title {
+        font-size: 0.62rem;
+    }
+
+    .terminal-version {
+        display: none;
+    }
+
+    .terminal-output {
+        padding: 18px;
+        height: 300px;
+        font-size: 0.74rem;
+    }
+
+    .terminal-form {
+        padding: 16px;
+    }
+
+    .terminal-prompt {
+        flex-basis: 100%;
+    }
+
+    #terminal-input {
+        font-size: 16px;
+    }
+
+    .terminal-quick-commands {
+        padding: 16px;
+    }
+
+    .terminal-footer {
+        padding: 12px 16px;
+    }
+}

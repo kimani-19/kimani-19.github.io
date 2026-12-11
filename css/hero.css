@@ -1,0 +1,494 @@
+
+/* ========================================
+   INTERACTIVE HERO SECTION
+   ======================================== */
+
+.hero {
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    min-height: 620px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 5;
+    min-width: 0;
+}
+
+.hero-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #60a5fa;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    margin-bottom: 22px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #22d3ee;
+    box-shadow: 0 0 12px #22d3ee;
+    animation: status-pulse 2.5s infinite;
+}
+
+.hero h1 {
+    font-size: clamp(2.3rem, 4vw, 3.7rem);
+    line-height: 1.12;
+    letter-spacing: -0.045em;
+    margin-bottom: 22px;
+}
+
+.gradient-text {
+    display: block;
+    color: #60a5fa;
+    background: linear-gradient(
+        90deg,
+        #60a5fa,
+        #22d3ee
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-text .hero-role {
+    color: #bfdbfe;
+    font-size: 1.08rem;
+    font-weight: 600;
+}
+
+.hero-buttons {
+    margin-top: 30px;
+}
+
+.hero-media {
+    width: 100%;
+    min-width: 0;
+    justify-self: stretch;
+}
+
+/* ========================================
+   NETWORK PANEL
+   ======================================== */
+
+.network-panel {
+    --pointer-x: 50%;
+    --pointer-y: 50%;
+
+    position: relative;
+    padding: 24px;
+    border: 1px solid rgba(96, 165, 250, 0.22);
+    border-radius: 24px;
+
+    background:
+        radial-gradient(
+            280px circle at
+            var(--pointer-x) var(--pointer-y),
+            rgba(37, 99, 235, 0.16),
+            transparent 75%
+        ),
+        linear-gradient(
+            145deg,
+            #101d31,
+            #07101e
+        );
+
+    box-shadow:
+        0 24px 70px rgba(0, 0, 0, 0.30),
+        inset 0 0 35px rgba(59, 130, 246, 0.03);
+}
+
+.network-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #93c5fd;
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-align: center;
+    font-weight: 700;
+}
+
+.network-indicator {
+    width: 6px;
+    height: 6px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #34d399;
+    box-shadow: 0 0 10px #34d399;
+}
+
+/* ========================================
+   TECHNOLOGY GRID
+   ======================================== */
+
+.network-grid {
+    position: relative;
+    isolation: isolate;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(3, minmax(0, 1fr));
+    place-items: center;
+
+    width: 100%;
+    aspect-ratio: 1;
+    margin: 18px auto;
+
+    background-image:
+        linear-gradient(
+            rgba(96, 165, 250, 0.04) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(96, 165, 250, 0.04) 1px,
+            transparent 1px
+        );
+
+    background-size: 24px 24px;
+}
+
+/* ========================================
+   ANIMATED CONNECTIONS
+   ======================================== */
+
+.network-connections {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.network-lines path {
+    fill: none;
+    stroke: rgba(96, 165, 250, 0.30);
+    stroke-width: 0.8;
+}
+
+.network-signals path {
+    fill: none;
+    stroke: #67e8f9;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-dasharray: 4 96;
+    animation: signal-flow 3s linear infinite;
+}
+
+.network-signals path:nth-child(2n) {
+    animation-delay: -1s;
+}
+
+.network-signals path:nth-child(3n) {
+    animation-delay: -2s;
+}
+
+/* ========================================
+   TECHNOLOGY BUTTONS
+   ======================================== */
+
+.tech-node {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+
+    width: 90%;
+    max-width: 116px;
+    min-height: 60px;
+    padding: 10px 4px;
+
+    background: #14263d;
+    border: 1px solid rgba(96, 165, 250, 0.30);
+    border-radius: 12px;
+
+    color: #e2e8f0;
+    font: inherit;
+    cursor: pointer;
+
+    transition:
+        transform 200ms ease,
+        border-color 200ms ease,
+        background 200ms ease,
+        box-shadow 200ms ease;
+}
+
+.tech-node span {
+    font-size: clamp(0.74rem, 1.2vw, 0.94rem);
+    font-weight: 700;
+}
+
+.tech-node small {
+    color: #a8b9d1;
+    font-size: 0.63rem;
+}
+
+.tech-node:hover,
+.tech-node.active,
+.tech-node:focus-visible {
+    transform: translateY(-4px);
+    background: #1c3957;
+    border-color: #67e8f9;
+    box-shadow: 0 0 22px rgba(34, 211, 238, 0.15);
+}
+
+.tech-node:focus-visible {
+    outline: 2px solid #67e8f9;
+    outline-offset: 4px;
+}
+
+/* ========================================
+   CENTRAL PROFILE
+   ======================================== */
+
+.network-profile {
+    position: relative;
+    width: 82%;
+    max-width: 112px;
+    aspect-ratio: 1;
+
+    display: grid;
+    place-items: center;
+}
+
+.hero-media .network-profile img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 2px solid #60a5fa;
+    box-shadow: 0 0 30px rgba(59, 130, 246, 0.30);
+}
+
+.profile-ring {
+    position: absolute;
+    inset: -8px;
+    border: 1px solid rgba(34, 211, 238, 0.45);
+    border-radius: 50%;
+    pointer-events: none;
+    animation: profile-pulse 3s ease-out infinite;
+}
+
+/* ========================================
+   DYNAMIC TECHNOLOGY DETAILS
+   ======================================== */
+
+.network-details {
+    min-height: 125px;
+    padding: 16px;
+    border: 1px solid rgba(96, 165, 250, 0.15);
+    border-radius: 14px;
+    background: rgba(15, 23, 42, 0.80);
+}
+
+.network-details h3 {
+    color: #93c5fd;
+    font-size: 0.95rem;
+    margin: 0 0 6px;
+}
+
+.network-details p {
+    color: #b7c7db;
+    font-size: 0.83rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.network-footer {
+    color: #94a3b8;
+    font-size: 0.61rem;
+    letter-spacing: 0.12em;
+    text-align: center;
+    margin-top: 18px;
+}
+
+/* ========================================
+   KEYFRAME ANIMATIONS
+   ======================================== */
+
+@keyframes signal-flow {
+    from {
+        stroke-dashoffset: 100;
+    }
+
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+@keyframes profile-pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.65;
+    }
+
+    50% {
+        transform: scale(1.12);
+        opacity: 0.20;
+    }
+}
+
+@keyframes status-pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.45;
+    }
+}
+
+/* ========================================
+   RESPONSIVE NAVIGATION
+   ======================================== */
+
+.nav-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    padding: 10px;
+
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.nav-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: #e2e8f0;
+    border-radius: 2px;
+}
+
+.section {
+    scroll-margin-top: 100px;
+}
+
+/* ========================================
+   MOBILE AND TABLET RESPONSIVENESS
+   ======================================== */
+
+@media (max-width: 920px) {
+    .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        gap: 36px;
+        padding-top: 44px;
+    }
+
+    .hero-media {
+        max-width: 540px;
+        justify-self: center;
+    }
+
+    .navbar.nav-enhanced .navbar-inner {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .navbar.nav-enhanced .nav-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+
+    .navbar.nav-enhanced .nav {
+        grid-column: 1 / -1;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .navbar.nav-enhanced .nav:not(.is-open) {
+        display: none;
+    }
+
+    .navbar.nav-enhanced .nav a {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding-inline: 18px;
+    }
+
+    .hero h1 {
+        font-size: 2.35rem;
+    }
+
+    .network-panel {
+        padding: 14px;
+        border-radius: 18px;
+    }
+
+    .tech-node {
+        min-height: 50px;
+    }
+
+    .tech-node small {
+        font-size: 0.57rem;
+    }
+
+    .network-details {
+        min-height: 145px;
+    }
+
+    .brand-title {
+        font-size: 0.68rem;
+        white-space: normal;
+    }
+
+    .brand-name {
+        font-size: 0.85rem;
+        white-space: normal;
+    }
+
+    .logo {
+        flex-shrink: 0;
+    }
+}
+
+/* ========================================
+   ACCESSIBILITY: REDUCED MOTION
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .network-signals path,
+    .profile-ring,
+    .status-dot {
+        animation: none;
+    }
+
+    .tech-node {
+        transition: none;
+    }
+
+    .tech-node:hover,
+    .tech-node.active {
+        transform: none;
+    }
+
+    .fade-in {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
