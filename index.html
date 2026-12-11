@@ -17,8 +17,106 @@
       <link rel="stylesheet" href="css/skills.css" />
       <link rel="stylesheet" href="css/experience.css" />
       <link rel="stylesheet" href="css/terminal.css" />
+      <link rel="stylesheet" href="css/background.css" />
   </head>
   <body>
+
+<!-- ========================================
+     AMBIENT DOMINO BACKGROUND
+     ======================================== -->
+
+<div
+  class="ambient-background"
+  id="ambient-background"
+  aria-hidden="true"
+>
+  <div class="ambient-grid"></div>
+
+  <div class="ambient-glow glow-one"></div>
+  <div class="ambient-glow glow-two"></div>
+  <!-- Connected particle network -->
+
+  <canvas
+    id="particle-network"
+    class="particle-network"
+    aria-hidden="true"
+  ></canvas>
+
+  <div class="floating-dominoes">
+
+    <span class="floating-domino"
+      style="--x: 4%; --y: 12%; --size: 42px;
+      --rotation: -35deg; --duration: 18s; --delay: -4s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 20%; --y: 5%; --size: 28px;
+      --rotation: 25deg; --duration: 22s; --delay: -9s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 45%; --y: 14%; --size: 34px;
+      --rotation: -65deg; --duration: 25s; --delay: -12s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 72%; --y: 8%; --size: 38px;
+      --rotation: 45deg; --duration: 19s; --delay: -6s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 91%; --y: 20%; --size: 48px;
+      --rotation: -20deg; --duration: 24s; --delay: -10s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 12%; --y: 40%; --size: 32px;
+      --rotation: 50deg; --duration: 21s; --delay: -8s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 35%; --y: 48%; --size: 25px;
+      --rotation: -40deg; --duration: 26s; --delay: -15s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 64%; --y: 42%; --size: 44px;
+      --rotation: 30deg; --duration: 20s; --delay: -5s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 85%; --y: 54%; --size: 30px;
+      --rotation: -55deg; --duration: 23s; --delay: -11s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 3%; --y: 75%; --size: 50px;
+      --rotation: 15deg; --duration: 24s; --delay: -7s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 26%; --y: 82%; --size: 35px;
+      --rotation: -25deg; --duration: 19s; --delay: -12s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 53%; --y: 72%; --size: 30px;
+      --rotation: 60deg; --duration: 27s; --delay: -16s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 77%; --y: 85%; --size: 42px;
+      --rotation: -45deg; --duration: 22s; --delay: -9s;">
+    </span>
+
+    <span class="floating-domino"
+      style="--x: 94%; --y: 78%; --size: 28px;
+      --rotation: 35deg; --duration: 25s; --delay: -14s;">
+    </span>
+
+  </div>
+</div>
+
     <header class="navbar">
       <div class="navbar-inner">
         <div class="brand">
@@ -99,6 +197,14 @@
         <p></p>
 
         <div class="hero-buttons">
+          <button
+            type="button"
+            class="background-toggle"
+            id="background-toggle"
+            hidden
+          >
+            Pause Background Animation
+          </button>
           <a href="#projects" class="btn">View Work</a>
           <div
             class="resume-preview-trigger"
@@ -2649,5 +2755,7 @@
 <script type="module" src="js/domino.js"></script>
 <script type="module" src="js/skills.js"></script>
 <script type="module" src="js/terminal.js"></script>
+<script type="module" src="js/background.js"></script>
+<script type="module" src="js/particles.js"></script>
   </body>
 </html>

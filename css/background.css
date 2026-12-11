@@ -1,0 +1,400 @@
+
+/* ========================================
+   GLOBAL AMBIENT BACKGROUND
+   ======================================== */
+
+body {
+    isolation: isolate;
+}
+
+.ambient-background {
+    --domino-opacity: 0.34;
+
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+
+    overflow: hidden;
+    pointer-events: none;
+
+    background: linear-gradient(
+        145deg,
+        #020617,
+        #0b1526,
+        #080f1c
+    );
+}
+
+/* ========================================
+   ENGINEERING BACKGROUND GRID
+   ======================================== */
+
+.ambient-grid {
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        linear-gradient(
+            rgba(96, 165, 250, 0.035) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(96, 165, 250, 0.035) 1px,
+            transparent 1px
+        );
+
+    background-size: 48px 48px;
+
+    opacity: 0.65;
+}
+
+/* ========================================
+   AMBIENT LIGHTING
+   ======================================== */
+
+.ambient-glow {
+    position: absolute;
+    width: 65vw;
+    height: 65vw;
+    max-width: 900px;
+    max-height: 900px;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.glow-one {
+    top: -25%;
+    right: -15%;
+
+    background: radial-gradient(
+        circle,
+        rgba(37, 99, 235, 0.13),
+        transparent 70%
+    );
+}
+
+.glow-two {
+    bottom: -30%;
+    left: -15%;
+
+    background: radial-gradient(
+        circle,
+        rgba(6, 182, 212, 0.08),
+        transparent 70%
+    );
+}
+
+/* ========================================
+   FLOATING DOMINOES
+   ======================================== */
+
+.floating-dominoes {
+    position: absolute;
+    inset: 0;
+}
+
+.floating-domino {
+    position: absolute;
+
+    left: var(--x);
+    top: var(--y);
+
+    width: var(--size);
+    height: calc(var(--size) * 2);
+
+    border: 1px solid
+        rgba(96, 165, 250, 0.65);
+
+    border-radius: 7px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(40, 75, 110, 0.75),
+        rgba(15, 32, 54, 0.65)
+    );
+
+    box-shadow:
+        4px 4px 0 rgba(2, 6, 23, 0.65),
+        0 0 20px rgba(59, 130, 246, 0.12);
+
+    opacity: var(--domino-opacity);
+
+    transform: rotate(var(--rotation));
+}
+
+/* Domino dots and center dividing line */
+
+.floating-domino::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    border-radius: inherit;
+
+    background:
+
+        radial-gradient(
+            circle at 27% 14%,
+            #93c5fd 0 2px,
+            transparent 2.7px
+        ),
+
+        radial-gradient(
+            circle at 50% 25%,
+            #93c5fd 0 2px,
+            transparent 2.7px
+        ),
+
+        radial-gradient(
+            circle at 73% 36%,
+            #93c5fd 0 2px,
+            transparent 2.7px
+        ),
+
+        radial-gradient(
+            circle at 27% 65%,
+            #93c5fd 0 2px,
+            transparent 2.7px
+        ),
+
+        radial-gradient(
+            circle at 73% 85%,
+            #93c5fd 0 2px,
+            transparent 2.7px
+        ),
+
+        linear-gradient(
+            transparent 49%,
+            rgba(147, 197, 253, 0.55) 49%,
+            rgba(147, 197, 253, 0.55) 51%,
+            transparent 51%
+        );
+}
+
+/* Additional depth variations */
+
+.floating-domino:nth-child(3n) {
+    opacity: calc(var(--domino-opacity) * 0.55);
+}
+
+.floating-domino:nth-child(5n) {
+    opacity: calc(var(--domino-opacity) * 0.75);
+}
+
+/* ========================================
+   DOMINO ANIMATION
+   ======================================== */
+
+.ambient-background.motion-enabled
+.floating-domino {
+
+    animation:
+        floating-domino-motion
+        var(--duration)
+        ease-in-out
+        infinite
+        alternate;
+
+    animation-delay: var(--delay);
+}
+
+@keyframes floating-domino-motion {
+
+    0% {
+        transform:
+            translate3d(-20px, -45px, 0)
+            rotate(var(--rotation));
+    }
+
+    50% {
+        transform:
+            translate3d(20px, 10px, 0)
+            rotate(calc(var(--rotation) + 30deg));
+    }
+
+    100% {
+        transform:
+            translate3d(-10px, 75px, 0)
+            rotate(calc(var(--rotation) + 65deg));
+    }
+}
+
+/* ========================================
+   MOVING BACKGROUND LIGHTING
+   ======================================== */
+
+.ambient-background.motion-enabled .glow-one {
+    animation: ambient-light-motion
+        30s ease-in-out infinite alternate;
+}
+
+.ambient-background.motion-enabled .glow-two {
+    animation: ambient-light-motion
+        35s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes ambient-light-motion {
+
+    from {
+        transform: translate3d(0, 0, 0);
+    }
+
+    to {
+        transform: translate3d(-100px, 80px, 0);
+    }
+}
+
+/* ========================================
+   ANIMATION PAUSE STATE
+   ======================================== */
+
+.ambient-background.motion-paused
+.floating-domino,
+
+.ambient-background.motion-paused
+.ambient-glow {
+
+    animation-play-state: paused;
+}
+
+/* ========================================
+   BACKGROUND ANIMATION CONTROL
+   ======================================== */
+
+.background-toggle {
+    display: inline-block;
+
+    padding: 7px 12px;
+    margin-top: 5px;
+
+    border: 1px solid
+        rgba(96, 165, 250, 0.20);
+
+    border-radius: 7px;
+
+    background: rgba(15, 23, 42, 0.65);
+
+    color: #94a3b8;
+
+    font: inherit;
+    font-size: 0.72rem;
+
+    cursor: pointer;
+}
+
+.background-toggle[hidden] {
+    display: none;
+}
+
+.background-toggle:hover {
+    color: #bfdbfe;
+    border-color: #60a5fa;
+}
+
+.background-toggle:focus-visible {
+    outline: 2px solid #67e8f9;
+    outline-offset: 4px;
+}
+
+/* ========================================
+   MOBILE OPTIMIZATION
+   ======================================== */
+
+@media (max-width: 768px) {
+
+    .ambient-background {
+        --domino-opacity: 0.24;
+    }
+
+    .floating-domino:nth-child(even) {
+        display: none;
+    }
+
+    .ambient-grid {
+        background-size: 36px 36px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .floating-domino:nth-child(n+10) {
+        display: none;
+    }
+
+    .ambient-background {
+        --domino-opacity: 0.20;
+    }
+}
+
+/* ========================================
+   ACCESSIBILITY
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ambient-background .floating-domino,
+    .ambient-background .ambient-glow {
+
+        animation: none !important;
+    }
+
+    .background-toggle {
+        display: none;
+    }
+}
+
+/* ========================================
+   CONNECTED PARTICLE NETWORK
+   ======================================== */
+
+.particle-network {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    pointer-events: none;
+
+    opacity: 0.85;
+
+    z-index: 1;
+}
+
+/* Keep dominoes above the particle network */
+
+.floating-dominoes {
+    z-index: 2;
+}
+
+/* Slightly stronger domino visibility */
+
+.ambient-background {
+    --domino-opacity: 0.38;
+}
+
+/* Mobile optimization */
+
+@media (max-width: 768px) {
+
+    .particle-network {
+        opacity: 0.60;
+    }
+
+    .ambient-background {
+        --domino-opacity: 0.24;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .ambient-background {
+        --domino-opacity: 0.20;
+    }
+}
