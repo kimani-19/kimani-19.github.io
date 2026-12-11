@@ -3,8 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
+    <title>Kimani Andrew Munn | Systems Analyst &amp; Software Development</title>
+
+<meta
+  name="description"
+  content="Systems Analyst and aspiring Software Engineer specializing in software development, enterprise systems, database management, cloud infrastructure and business automation."
+/>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/hero.css" />
   </head>
   <body>
     <header class="navbar">
@@ -14,12 +20,26 @@
           <div class="brand-text">
             <div class="brand-name">Kimani Andrew Munn</div>
             <div class="brand-title">
-              Cloud Engineer | Cybersecurity Analyst
+                Systems Analyst | Aspiring Software Engineer
             </div>
           </div>
         </div>
-
-        <nav class="nav" aria-label="Primary navigation">
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav
+          class="nav"
+          id="primary-navigation"
+          aria-label="Primary navigation"
+        >
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
           <a href="#cloud">Cloud</a>
@@ -41,8 +61,32 @@
     <!-- HERO -->
     <section class="hero">
       <div class="hero-text">
-        <h1>Cloud Engineer | Cybersecurity Analyst</h1>
+        <div class="hero-eyebrow">
+  <span class="status-dot"></span>
+  SYSTEMS ANALYSIS &amp; SOFTWARE ENGINEERING
+</div>
 
+<h1>
+  Building Software.
+  <span class="gradient-text">Connecting Systems.</span>
+  Solving Problems.
+</h1>
+
+<p class="hero-role">
+  Systems Analyst | Aspiring Software Engineer
+</p>
+
+<p>
+  Master's graduate in Computer Science with hands-on
+  experience in full-stack software development,
+  enterprise systems, database management, cloud
+  infrastructure and business automation.
+</p>
+
+<p>
+  Transforming business requirements into secure,
+  reliable and scalable technology solutions.
+</p>
         <p></p>
         <p></p>
         <p></p>
@@ -86,9 +130,177 @@
         </div>
       </div>
 
-      <div class="hero-media">
-        <img src="Profile-image.jpeg" alt="Kimani Munn" loading="lazy" />
+      
+<div class="hero-media">
+  <div class="network-panel" id="technology-network">
+
+    <div class="network-header">
+      <span class="network-indicator"></span>
+      INTERCONNECTED TECHNOLOGY SYSTEMS
+    </div>
+
+    <div class="network-grid">
+
+      <!-- Animated network connections -->
+
+      <svg
+        class="network-connections"
+        viewBox="0 0 300 300"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <g class="network-lines">
+          <path d="M150 150 L50 50" />
+          <path d="M150 150 L150 50" />
+          <path d="M150 150 L250 50" />
+          <path d="M150 150 L50 150" />
+          <path d="M150 150 L250 150" />
+          <path d="M150 150 L50 250" />
+          <path d="M150 150 L150 250" />
+          <path d="M150 150 L250 250" />
+        </g>
+
+        <g class="network-signals">
+          <path pathLength="100" d="M150 150 L50 50" />
+          <path pathLength="100" d="M150 150 L150 50" />
+          <path pathLength="100" d="M150 150 L250 50" />
+          <path pathLength="100" d="M150 150 L50 150" />
+          <path pathLength="100" d="M150 150 L250 150" />
+          <path pathLength="100" d="M150 150 L50 250" />
+          <path pathLength="100" d="M150 150 L150 250" />
+          <path pathLength="100" d="M150 150 L250 250" />
+        </g>
+      </svg>
+
+      <!-- Technology nodes -->
+
+      <button
+        type="button"
+        class="tech-node active"
+        data-tech="Frontend Development"
+        data-description="Building responsive interfaces and reusable application components with React, Next.js, TypeScript and Tailwind CSS."
+        aria-pressed="true"
+      >
+        <span>React</span>
+        <small>Frontend</small>
+      </button>
+
+      <button
+        type="button"
+        class="tech-node"
+        data-tech="Programming"
+        data-description="Developing programming, problem-solving and automation skills using Python, Java and TypeScript."
+        aria-pressed="false"
+      >
+        <span>Python</span>
+        <small>Programming</small>
+      </button>
+
+      <button
+        type="button"
+        class="tech-node"
+        data-tech="Cloud Infrastructure"
+        data-description="Application deployment, virtual machines, networking and cloud infrastructure using GCP and Vercel."
+        aria-pressed="false"
+      >
+        <span>Cloud</span>
+        <small>Infrastructure</small>
+      </button>
+
+      <button
+        type="button"
+        class="tech-node"
+        data-tech="Database Management"
+        data-description="Database-driven applications, SQL queries, data migration and PostgreSQL integration using Supabase."
+        aria-pressed="false"
+      >
+        <span>SQL</span>
+        <small>Databases</small>
+      </button>
+
+      <!-- Central profile photograph -->
+
+      <div class="network-profile">
+        <div class="profile-ring"></div>
+
+        <img
+          src="Profile-image.jpeg"
+          alt="Kimani Andrew Munn"
+          fetchpriority="high"
+        />
       </div>
+
+      <button
+        type="button"
+        class="tech-node"
+        data-tech="Enterprise Systems"
+        data-description="Systems analysis, ERP systems, Sage 300, business processes and enterprise application integration."
+        aria-pressed="false"
+      >
+        <span>ERP</span>
+        <small>Sage 300</small>
+      </button>
+
+      <button
+        type="button"
+        class="tech-node"
+        data-tech="Backend Development"
+        data-description="Developing backend services, REST APIs, application logic and integrations using Node.js and Express.js."
+        aria-pressed="false"
+      >
+        <span>Node.js</span>
+        <small>Backend</small>
+      </button>
+
+      <button
+        type="button"
+        class="tech-node"
+        data-tech="AI &amp; Automation"
+        data-description="Exploring n8n, OpenAI APIs, intelligent lead qualification and automated business workflows."
+        aria-pressed="false"
+      >
+        <span>AI</span>
+        <small>Automation</small>
+      </button>
+
+      <button
+        type="button"
+        class="tech-node"
+        data-tech="Business Intelligence"
+        data-description="Business reporting, data analysis and visualization using Power BI, SQL and Excel."
+        aria-pressed="false"
+      >
+        <span>Power BI</span>
+        <small>Analytics</small>
+      </button>
+
+    </div>
+
+    <!-- Dynamic technology information -->
+
+    <div
+      class="network-details"
+      aria-live="polite"
+      aria-atomic="true"
+    >
+      <h3 id="network-tech-title">
+        Frontend Development
+      </h3>
+
+      <p id="network-tech-description">
+        Building responsive interfaces and reusable
+        application components with React, Next.js,
+        TypeScript and Tailwind CSS.
+      </p>
+    </div>
+
+    <div class="network-footer">
+      INTERACT WITH THE TECHNOLOGY NETWORK
+    </div>
+
+  </div>
+</div>
+
     </section>
 
     <!-- ABOUT -->
@@ -242,5 +454,7 @@
     </footer>
 
     <script src="script.js"></script>
+    <script type="module" src="js/network.js"></script>
+    <script type="module" src="js/navigation.js"></script>
   </body>
 </html>
